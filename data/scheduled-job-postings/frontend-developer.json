@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T19:14:02.946Z",
+  "generatedAt": "2026-11-28T17:51:39.879Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -113,6 +113,25 @@
       ]
     },
     {
+      "id": "5981643518",
+      "title": "Frontend Developer - React/Node.js",
+      "company": "Capco",
+      "location": "Toronto, Ontario",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 92000,
+      "salaryMax": 118000,
+      "createdAt": "2026-11-28T04:54:13Z",
+      "descriptionSnippet": "Build engaging digital experiences. Create modern web applications. Bring great user experiences to life. The Role We are looking for a talented Frontend Developer with 3 years of professional software development experience to join Capco's Technology & Engineering practice in Toronto. In this role, you will focus primarily on designing, developing and enhancing modern web applications using React, Node.js and JavaScript. You will play an important role in building responsive, reliable and main…",
+      "redirectUrl": "https://www.adzuna.ca/details/5981643518?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "React",
+        "JavaScript",
+        "Node.js"
+      ]
+    },
+    {
       "id": "5976170859",
       "title": "Frontend Developer (React/Next.js)",
       "company": "Modall",
@@ -131,51 +150,40 @@
       ]
     },
     {
-      "id": "5956813600",
-      "title": "Junior Frontend Developer, Custom Webshop Development",
-      "company": "Xsolla",
-      "location": "Montréal, Québec",
-      "category": "Engineering Jobs",
+      "id": "5981642332",
+      "title": "Senior Frontend Developer (React) - ShareGate",
+      "company": "ShareGate",
+      "location": "Canada",
+      "category": "IT Jobs",
       "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-07T05:12:45Z",
-      "descriptionSnippet": "ABOUT YOU You will build high-performance interfaces that power our promotional tools, segmentation dashboards, and real-time operational workflows used by game studios worldwide. This role requires strong technical skills, a product mindset, and a passion for crafting fast, elegant UIs at scale. À PROPOS DE VOUS Vous bâtirez des interfaces très performantes qui alimentent nos outils promotionnels, nos tableaux de bord de segmentation et nos flux de travail opérationnels en temps réel, utilisés…",
-      "redirectUrl": "https://www.adzuna.ca/details/5956813600?utm_medium=api&utm_source=3ebb75f8",
+      "salaryMin": 125000,
+      "salaryMax": 160000,
+      "createdAt": "2026-11-28T04:52:56Z",
+      "descriptionSnippet": "About ShareGate ShareGate is the leading Microsoft 365 migration and governance platform, trusted by over 100,000 IT pros for its unmatched simplicity. It offers the simplest, most reliable, and most affordable way to move business data to Microsoft 365. Whether migrating from Google Workspace, file shares, Exchange Online, SharePoint On-Premises, or tenant-to-tenant, ShareGate gets the job done, without surprises. From cloud transformation to M&A integration, it keeps things just damn simple. …",
+      "redirectUrl": "https://www.adzuna.ca/details/5981642332?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": [
-        "Dashboarding"
+        "React"
       ]
     },
     {
-      "id": "5899464591",
-      "title": "Développeur(euse) frontend senior - Senior Frontend Developer",
-      "company": "OneSpan",
-      "location": "Montréal, Québec",
+      "id": "5981640939",
+      "title": "Senior Frontend Developer - React/Node.js",
+      "company": "Capco",
+      "location": "Toronto, Ontario",
       "category": "IT Jobs",
       "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-09-26T04:59:39Z",
-      "descriptionSnippet": "At OneSpan , we specialize in digital identity and anti-fraud solutions that create exceptional and secure experiences. En tant que développeur front-end senior , vous jouerez un rôle clé dans la conception et la mise en œuvre des expériences Web qui sous-tendent les produits d’OneSpan en matière de contrats numériques et de signature électronique. Vous assumerez la responsabilité technique d’initiatives front-end complexes, contribuerez à définir l’architecture de l’interface utilisateur et le…",
-      "redirectUrl": "https://www.adzuna.ca/details/5899464591?utm_medium=api&utm_source=3ebb75f8",
+      "salaryMin": 118000,
+      "salaryMax": 152000,
+      "createdAt": "2026-11-28T04:51:08Z",
+      "descriptionSnippet": "Build engaging digital experiences. Create modern web applications. Bring great user experiences to life. The Role We are looking for a talented Senior Frontend Developer with 6 years of professional software development experience to join Capco's Technology & Engineering practice in Toronto. In this role, you will focus primarily on designing, developing and enhancing modern web applications using React, Node.js and JavaScript. You will play an important role in building responsive, reliable a…",
+      "redirectUrl": "https://www.adzuna.ca/details/5981640939?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5976168829",
-      "title": "Développeur(euse) frontend senior - Senior Frontend Developer",
-      "company": "OneSpan",
-      "location": "Montréal, Québec",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-23T09:09:30Z",
-      "descriptionSnippet": "Job Description Job Description:\\n\\n At OneSpan, we specialize in digital identity and anti-fraud solutions that create exceptional and secure experiences.\\n\\nEn tant que développeur front-end senior, vous jouerez un rôle clé dans la conception et la mise en œuvre des expériences Web qui sous-tendent les produits d'OneSpan en matière de contrats numériques et de signature électronique. Vous assumerez la responsabilité technique d'initiatives front-end complexes, contribuerez à définir l'archite…",
-      "redirectUrl": "https://www.adzuna.ca/details/5976168829?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
+      "extractedKeywords": [
+        "React",
+        "JavaScript",
+        "Node.js"
+      ]
     }
   ]
 }
