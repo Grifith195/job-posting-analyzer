@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:51:39.879Z",
+  "generatedAt": "2026-11-29T18:21:44.242Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -92,24 +92,6 @@
       "extractedKeywords": []
     },
     {
-      "id": "5907688688",
-      "title": "Data Analyst",
-      "company": "People Corporation",
-      "location": "Markham, York region",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 60000,
-      "salaryMax": 70000,
-      "createdAt": "2026-10-02T04:33:39Z",
-      "descriptionSnippet": "We are seeking a Data Analyst to work in our Toronto office providing support to our management staff in the administration of group insurance and self-funded health benefits and both defined benefit and defined contribution pension plans. The successful candidate will play a role in data management, data analysis, and reporting metrics. The Data Analyst will: Generate data exports and reports by developing queries to retrieve data from the databases and ensuring data quality and assurance Perf…",
-      "redirectUrl": "https://www.adzuna.ca/details/5907688688?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Reporting",
-        "Metrics"
-      ]
-    },
-    {
       "id": "5727144132",
       "title": "Data Analyst",
       "company": "Jose Merciline",
@@ -168,6 +150,23 @@
       "redirectUrl": "https://www.adzuna.ca/details/5972980993?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
+    },
+    {
+      "id": "5980821770",
+      "title": "Data Analyst",
+      "company": "Epsilon Solutions LTD",
+      "location": "Toronto, Ontario",
+      "category": "Accounting & Finance Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-11-27T09:11:13Z",
+      "descriptionSnippet": "Job Description Job Description \\n\\n \\n \\n Role Name:\\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n Data Analyst \\n \\n \\n \\n \\n \\n \\n Location:\\n Toronto 4 days a week on site F2F interview required\\n \\n \\n JOB DESCRIPTION:\\n \\n \\n \\n \\n \\n Must have \\n 6 years of Business domain experience as a Data Analyst experience of client facing products \\n \\n Strong SQL in relation and nonrelational database environment \\n \\n Ability to analyze business requirement current state to produce IT requirements \\n \\n…",
+      "redirectUrl": "https://www.adzuna.ca/details/5980821770?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "SQL"
+      ]
     }
   ]
 }
