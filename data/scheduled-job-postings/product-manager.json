@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:59:03.650Z",
+  "generatedAt": "2026-12-02T07:21:12.981Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -7,6 +7,26 @@
     "resultsPerPage": 10
   },
   "jobs": [
+    {
+      "id": "5983552505",
+      "title": "Product Manager",
+      "company": "Teckhorizon Inc",
+      "location": "Regent Park, City of Toronto",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 218400,
+      "salaryMax": 218400,
+      "createdAt": "2026-11-30T13:57:12Z",
+      "descriptionSnippet": "Our Client is seeking an experienced Senior Product Manager to lead strategic and operational product management activities for complex IT and digital transformation initiatives. The successful candidate will define product vision and strategy, manage product roadmaps, prioritize features, drive Agile delivery, and ensure customer-focused outcomes through effective stakeholder engagement and cross-functional collaboration. Key Responsibilities Define and communicate product vision, strategy, ob…",
+      "redirectUrl": "https://www.adzuna.ca/details/5983552505?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Agile",
+        "Communication",
+        "Stakeholder Management",
+        "Roadmapping"
+      ]
+    },
     {
       "id": "5508567386",
       "title": "Product Manager",
@@ -34,6 +54,21 @@
       "createdAt": "2026-10-23T20:02:12Z",
       "descriptionSnippet": "Who We Are SWTCH is pioneering EV charging solutions for multifamily and commercial properties across North America. Since 2016, our team of entrepreneurs, energy professionals, and technologists has been focused on unlocking the social, economic, and environmental benefits of widespread EV adoption. Today, our solutions are deployed in tens of thousands of locations —many of which are low-to-moderate income housing—helping to make clean mobility accessible for all. With an expanding footprint …",
       "redirectUrl": "https://www.adzuna.ca/details/5939705083?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5984727894",
+      "title": "Product Manager",
+      "company": "Innosystech Inc",
+      "location": "Toronto, Ontario",
+      "category": "Accounting & Finance Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-01T08:28:25Z",
+      "descriptionSnippet": "Job Description Job Description \\n\\t\\n\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Job Title \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Product Manager \\n\\t\\t\\t\\n\\t\\t\\n\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Location \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Toronto \\n\\t\\t\\t\\n\\t\\t\\n\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Work Model \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Hybrid \\n\\t\\t\\t\\n\\t\\t\\n\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Duration \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t 4 months \\n\\t\\t\\t\\n\\t\\t\\n\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Extension \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t 1 Time \\n\\t\\t\\t\\n\\t\\t\\n\\t\\n\\n\\n Must Haves \\n\\n \\n\\t 10 years of experience. \\…",
+      "redirectUrl": "https://www.adzuna.ca/details/5984727894?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -136,41 +171,6 @@
       "extractedKeywords": [
         "Stakeholder Management",
         "Product Strategy"
-      ]
-    },
-    {
-      "id": "5939030962",
-      "title": "Product Manager",
-      "company": "HTS",
-      "location": "Toronto, Ontario",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 130000,
-      "salaryMax": 160000,
-      "createdAt": "2026-10-23T04:52:06Z",
-      "descriptionSnippet": "Job Mandate The Product Manager reports to the Director, Business Solutions, who, as Product Owner, sets product vision, strategy, and priorities. As a trusted advisor to the Product Owner, the Product Manager helps shape KORE’s AI and application strategy and translates it into product goals, roadmaps, and a prioritized backlog. The primary focus of the role is building KORE’s enterprise AI platform from the ground up – integrating third-party large language models (LLMs), business application…",
-      "redirectUrl": "https://www.adzuna.ca/details/5939030962?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Reporting",
-        "Roadmapping"
-      ]
-    },
-    {
-      "id": "5967607441",
-      "title": "Product Manager",
-      "company": "Altea Recruiting",
-      "location": "Canada",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 95000,
-      "salaryMax": 135000,
-      "createdAt": "2026-11-16T04:49:02Z",
-      "descriptionSnippet": "About the Role As a Product Manager, you will be responsible for defining, prioritizing, and delivering product initiatives that align with business goals and user needs. You will work closely with cross-functional teams to guide products through the full lifecycle, from discovery and planning to launch and iteration. This role is suited for professionals who are strategic, analytical, and comfortable balancing business, user, and technical considerations. Your Responsibilities • Define product…",
-      "redirectUrl": "https://www.adzuna.ca/details/5967607441?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Stakeholder Management"
       ]
     }
   ]
