@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:21:12.981Z",
+  "generatedAt": "2026-12-03T12:07:44.439Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -56,38 +56,6 @@
       "source": "Adzuna",
       "extractedKeywords": [
         "Reporting"
-      ]
-    },
-    {
-      "id": "5974913910",
-      "title": "Lead, Frontend Developer",
-      "company": "Medcan",
-      "location": "Toronto, Ontario",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 85122,
-      "salaryMax": 117043,
-      "createdAt": "2026-11-22T05:06:20Z",
-      "descriptionSnippet": "Are you passionate about helping people live their healthiest lives? Do you thrive in a dynamic, supportive environment where your contributions truly matter? If so, Medcan is the place for you! This job is for a current vacancy. About the Role Medcan is seeking a highly skilled Lead Front-End Developer to own the development, performance, and continuous evolution of Medcan.com and our digital experience platform. This is a hands-on technical role for an experienced developer who wants to build…",
-      "redirectUrl": "https://www.adzuna.ca/details/5974913910?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5984429124",
-      "title": "Java FrontEnd Developer",
-      "company": "Capgemini",
-      "location": "Toronto, Ontario",
-      "category": "IT Jobs",
-      "contractType": "permanent",
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-01T05:56:30Z",
-      "descriptionSnippet": "Job Responsibility: Title: Angular UI Developer Location: Toronto, CA Job Type: Fulltime with Benefits. Job description: Capgemini is looking for a Java UI Developer on a fulltime position based in Toronto, CA , Canada. Key responsibilities: Design and develop user interfaces using Java-based frameworks and libraries such as JavaFX, Swing, or JSP (Java Server Pages) Ensure the UI is aesthetically pleasing, responsive, and user-friendly Collaborate with backend developers to integrate front-end …",
-      "redirectUrl": "https://www.adzuna.ca/details/5984429124?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Communication"
       ]
     },
     {
@@ -181,6 +149,42 @@
       "source": "Adzuna",
       "extractedKeywords": [
         "React"
+      ]
+    },
+    {
+      "id": "5981655428",
+      "title": "Senior Frontend Developer (React) - ShareGate",
+      "company": "Workleap",
+      "location": "Canada",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 125000,
+      "salaryMax": 160000,
+      "createdAt": "2026-11-28T05:05:15Z",
+      "descriptionSnippet": "Company Description Workleap is a Montreal-based tech company, founded in 2006. We're builders at heart, we make simple products that actually matter to the people who use them. We have two product lines: Workleap , built to make every manager more effective, and ShareGate , the world's leading solution for Microsoft 365 migration and governance. More than 15,000 companies worldwide trust us to do exactly that. We're intentional about who joins us. If you're the kind of person who gets excited …",
+      "redirectUrl": "https://www.adzuna.ca/details/5981655428?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "React"
+      ]
+    },
+    {
+      "id": "5981640939",
+      "title": "Senior Frontend Developer - React/Node.js",
+      "company": "Capco",
+      "location": "Toronto, Ontario",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 118000,
+      "salaryMax": 152000,
+      "createdAt": "2026-11-28T04:51:08Z",
+      "descriptionSnippet": "Build engaging digital experiences. Create modern web applications. Bring great user experiences to life. The Role We are looking for a talented Senior Frontend Developer with 6 years of professional software development experience to join Capco's Technology & Engineering practice in Toronto. In this role, you will focus primarily on designing, developing and enhancing modern web applications using React, Node.js and JavaScript. You will play an important role in building responsive, reliable a…",
+      "redirectUrl": "https://www.adzuna.ca/details/5981640939?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "React",
+        "JavaScript",
+        "Node.js"
       ]
     }
   ]
