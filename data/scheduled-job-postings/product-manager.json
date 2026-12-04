@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:07:44.439Z",
+  "generatedAt": "2026-12-04T18:30:43.844Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -26,6 +26,21 @@
         "Stakeholder Management",
         "Roadmapping"
       ]
+    },
+    {
+      "id": "5988852718",
+      "title": "Product Manager",
+      "company": "Kinitics Automation",
+      "location": "Sunset, Vancouver",
+      "category": "Engineering Jobs",
+      "contractType": null,
+      "salaryMin": 100000,
+      "salaryMax": 125000,
+      "createdAt": "2026-12-03T20:23:18Z",
+      "descriptionSnippet": "Vancouver, BC | Full-time | On-site Base salary: $100,000–$125,000 CAD Kinitics Automation is building a new class of motion control technology. Our proprietary Shape Memory Alloy (SMA) systems help industrial customers replace high-maintenance legacy actuation with simpler, more efficient, and more reliable alternatives. We’re hiring a Product Manager to help translate breakthrough engineering into products customers adopt at scale. This role sits at the intersection of engineering, customers,…",
+      "redirectUrl": "https://www.adzuna.ca/details/5988852718?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
     },
     {
       "id": "5508567386",
@@ -69,21 +84,6 @@
       "createdAt": "2026-10-23T20:02:12Z",
       "descriptionSnippet": "Who We Are SWTCH is pioneering EV charging solutions for multifamily and commercial properties across North America. Since 2016, our team of entrepreneurs, energy professionals, and technologists has been focused on unlocking the social, economic, and environmental benefits of widespread EV adoption. Today, our solutions are deployed in tens of thousands of locations —many of which are low-to-moderate income housing—helping to make clean mobility accessible for all. With an expanding footprint …",
       "redirectUrl": "https://www.adzuna.ca/details/5939705083?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5984727894",
-      "title": "Product Manager",
-      "company": "Innosystech Inc",
-      "location": "Toronto, Ontario",
-      "category": "Accounting & Finance Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-01T08:28:25Z",
-      "descriptionSnippet": "Job Description Job Description \\n\\t\\n\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Job Title \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Product Manager \\n\\t\\t\\t\\n\\t\\t\\n\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Location \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Toronto \\n\\t\\t\\t\\n\\t\\t\\n\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Work Model \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Hybrid \\n\\t\\t\\t\\n\\t\\t\\n\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Duration \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t 4 months \\n\\t\\t\\t\\n\\t\\t\\n\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t Extension \\n\\t\\t\\t\\n\\t\\t\\t\\n\\t\\t\\t 1 Time \\n\\t\\t\\t\\n\\t\\t\\n\\t\\n\\n\\n Must Haves \\n\\n \\n\\t 10 years of experience. \\…",
-      "redirectUrl": "https://www.adzuna.ca/details/5984727894?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -135,6 +135,23 @@
       ]
     },
     {
+      "id": "5846356689",
+      "title": "Product Manager",
+      "company": "IPG",
+      "location": "Truro, Colchester",
+      "category": "Sales Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-08-18T04:23:40Z",
+      "descriptionSnippet": "Position Description Title: Product Manager Department: Product Management Immediate Supervisor: VP Product Management and Customer Experience Status: Exempt Position Purpose: Lead the growth and success of an assigned product line by developing market-driven strategies, identifying new opportunities, and advancing product innovation. Through strong collaboration and customer engagement, this role helps drive sustainable revenue growth and long-term market leadership. Principal Accountabilities…",
+      "redirectUrl": "https://www.adzuna.ca/details/5846356689?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Communication"
+      ]
+    },
+    {
       "id": "5960293869",
       "title": "Product Manager",
       "company": "AfterQuery Experts",
@@ -151,23 +168,6 @@
         "Testing",
         "Stakeholder Management",
         "Roadmapping"
-      ]
-    },
-    {
-      "id": "5846356689",
-      "title": "Product Manager",
-      "company": "IPG",
-      "location": "Truro, Colchester",
-      "category": "Sales Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-08-18T04:23:40Z",
-      "descriptionSnippet": "Position Description Title: Product Manager Department: Product Management Immediate Supervisor: VP Product Management and Customer Experience Status: Exempt Position Purpose: Lead the growth and success of an assigned product line by developing market-driven strategies, identifying new opportunities, and advancing product innovation. Through strong collaboration and customer engagement, this role helps drive sustainable revenue growth and long-term market leadership. Principal Accountabilities…",
-      "redirectUrl": "https://www.adzuna.ca/details/5846356689?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Communication"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:07:44.439Z",
+  "generatedAt": "2026-12-04T18:30:43.844Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -87,23 +87,6 @@
       ]
     },
     {
-      "id": "5954292140",
-      "title": "Software Developer",
-      "company": "Societ Inc.",
-      "location": "Canada",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-05T08:17:11Z",
-      "descriptionSnippet": "Job Description Job Description Software Developer \\n Build software that helps nonprofits do meaningful work. \\n At Societ, we create software for nonprofit organizations. We’re looking for an experienced Software Developer who enjoys solving complex problems, building useful features, and helping keep products dependable in production. \\n You’ll contribute across the development lifecycle, from understanding what clients need to designing, building, testing, and releasing solutions. You’ll wo…",
-      "redirectUrl": "https://www.adzuna.ca/details/5954292140?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Testing"
-      ]
-    },
-    {
       "id": "5862013778",
       "title": "Software Developer",
       "company": "GeoSpectrum Technologies, Inc",
@@ -136,21 +119,6 @@
       ]
     },
     {
-      "id": "5978432014",
-      "title": "Software Developer",
-      "company": "MSCP Heat Management Solutions",
-      "location": "Sherwood Park, Edmonton region",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 100000,
-      "salaryMax": 110000,
-      "createdAt": "2026-11-25T09:10:08Z",
-      "descriptionSnippet": "Job Description Job Description:\\n\\nSoftware Developer Salary: $100,000–$110,000 CAD annually Responsibilities The Software Developer will be responsible for the design, development, implementation, integration, maintenance, and continuous improvement of software applications, artificial intelligence (AI) capabilities, intelligent automation solutions, and digital technologies that support MSCP's operational, manufacturing, engineering, project management, and administrative functions. The role…",
-      "redirectUrl": "https://www.adzuna.ca/details/5978432014?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
       "id": "5927412575",
       "title": "Software Developer",
       "company": "Terra Recruitment Inc.",
@@ -162,6 +130,36 @@
       "createdAt": "2026-10-14T07:33:14Z",
       "descriptionSnippet": "Job Description Job Description Software Developer \\n \\n Salary: $80,000–$100,000 per year \\n Location: Lacombe, Alberta – On-Site \\n Position: Full-Time, Permanent \\n \\n The Opportunity \\n \\n Our client, an established organization within the food manufacturing industry, is seeking a Software Developer to join their team in Lacombe, Alberta. \\n \\n This is a hands-on development role focused on maintaining and enhancing business-critical applications, developing new solutions, improving system …",
       "redirectUrl": "https://www.adzuna.ca/details/5927412575?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5876811493",
+      "title": "Software Developer",
+      "company": "Alquemy",
+      "location": "Toronto, Ontario",
+      "category": "IT Jobs",
+      "contractType": "contract",
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-09-09T04:36:46Z",
+      "descriptionSnippet": "Job Description Senior Software Developer Role Overview We are seeking an experienced Software Developer with strong Java development skills and hands-on experience building real-time data streaming solutions in cloud environments. The ideal candidate will have expertise with technologies such as Apache Kafka, Apache Flink, and Google Cloud Platform (GCP), along with experience supporting production systems. Key Responsibilities Develop, maintain, and enhance Java-based applications and service…",
+      "redirectUrl": "https://www.adzuna.ca/details/5876811493?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5980823659",
+      "title": "Software Developer",
+      "company": "GeoSpectrum Technologies, Inc",
+      "location": "Port Coquitlam, Greater Vancouver",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-11-27T09:13:09Z",
+      "descriptionSnippet": "Job Description Job Description International Submarine Engineering \\n \\n Location: Port Coquitlam, BC \\n Workplace: Onsite \\n \\n About Us \\n For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. \\n ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put -…",
+      "redirectUrl": "https://www.adzuna.ca/details/5980823659?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     }

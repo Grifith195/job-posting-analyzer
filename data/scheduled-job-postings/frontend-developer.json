@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:07:44.439Z",
+  "generatedAt": "2026-12-04T18:30:43.844Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -40,44 +40,6 @@
       "redirectUrl": "https://www.adzuna.ca/details/5978746358?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
-    },
-    {
-      "id": "5814506136",
-      "title": "Senior Frontend Developer",
-      "company": "Tempo",
-      "location": "Canada",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-07-24T17:59:06Z",
-      "descriptionSnippet": "With over 30,000 customers, including a third of Fortune 500 companies, Tempo is trusted by organizations across the globe to make their workflows work better. We create a suite of integrated solutions for time management, resource planning, budget management, roadmapping, program management, reporting and more. We create the tech that enables the modern team to deliver – for every step from first vision to value. Since our beginning in 2007 as a project to make a time-tracking tool to help a c…",
-      "redirectUrl": "https://www.adzuna.ca/details/5814506136?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Reporting"
-      ]
-    },
-    {
-      "id": "5977438252",
-      "title": "Senior Frontend Developer (ReactJs)",
-      "company": "Infinity Solutions",
-      "location": "Ontario, Canada",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-24T13:55:25Z",
-      "descriptionSnippet": "SeniorFrontendDeveloper Location: Brampton, ON Job Type: Full Time / Contract Smmary Looking for a Sr. Front-End Developer with strong expertise in Angular, TypeScript, Micro Frontends, REST APIs, GraphQL, Azure DevOps, Docker, and Kubernetes. Experience with enterprise-scale applications, SSO integrations, and cloud-native development is highly preferred. Required Skills Angular 15 (Angular 19 Preferred), TypeScript, JavaScript, RxJS, Angular Signals, Angular Material, Micro Frontends, Module …",
-      "redirectUrl": "https://www.adzuna.ca/details/5977438252?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "TypeScript",
-        "JavaScript",
-        "Azure",
-        "Docker",
-        "API"
-      ]
     },
     {
       "id": "5329710798",
@@ -186,6 +148,38 @@
         "JavaScript",
         "Node.js"
       ]
+    },
+    {
+      "id": "5956813600",
+      "title": "Junior Frontend Developer, Custom Webshop Development",
+      "company": "Xsolla",
+      "location": "Montréal, Québec",
+      "category": "Engineering Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-11-07T05:12:45Z",
+      "descriptionSnippet": "ABOUT YOU You will build high-performance interfaces that power our promotional tools, segmentation dashboards, and real-time operational workflows used by game studios worldwide. This role requires strong technical skills, a product mindset, and a passion for crafting fast, elegant UIs at scale. À PROPOS DE VOUS Vous bâtirez des interfaces très performantes qui alimentent nos outils promotionnels, nos tableaux de bord de segmentation et nos flux de travail opérationnels en temps réel, utilisés…",
+      "redirectUrl": "https://www.adzuna.ca/details/5956813600?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Dashboarding"
+      ]
+    },
+    {
+      "id": "5899464591",
+      "title": "Développeur(euse) frontend senior - Senior Frontend Developer",
+      "company": "OneSpan",
+      "location": "Montréal, Québec",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-09-26T04:59:39Z",
+      "descriptionSnippet": "At OneSpan , we specialize in digital identity and anti-fraud solutions that create exceptional and secure experiences. En tant que développeur front-end senior , vous jouerez un rôle clé dans la conception et la mise en œuvre des expériences Web qui sous-tendent les produits d’OneSpan en matière de contrats numériques et de signature électronique. Vous assumerez la responsabilité technique d’initiatives front-end complexes, contribuerez à définir l’architecture de l’interface utilisateur et le…",
+      "redirectUrl": "https://www.adzuna.ca/details/5899464591?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
     }
   ]
 }
