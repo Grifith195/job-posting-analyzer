@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:30:43.844Z",
+  "generatedAt": "2026-12-05T18:30:22.721Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -7,26 +7,6 @@
     "resultsPerPage": 10
   },
   "jobs": [
-    {
-      "id": "5983552505",
-      "title": "Product Manager",
-      "company": "Teckhorizon Inc",
-      "location": "Regent Park, City of Toronto",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 218400,
-      "salaryMax": 218400,
-      "createdAt": "2026-11-30T13:57:12Z",
-      "descriptionSnippet": "Our Client is seeking an experienced Senior Product Manager to lead strategic and operational product management activities for complex IT and digital transformation initiatives. The successful candidate will define product vision and strategy, manage product roadmaps, prioritize features, drive Agile delivery, and ensure customer-focused outcomes through effective stakeholder engagement and cross-functional collaboration. Key Responsibilities Define and communicate product vision, strategy, ob…",
-      "redirectUrl": "https://www.adzuna.ca/details/5983552505?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Agile",
-        "Communication",
-        "Stakeholder Management",
-        "Roadmapping"
-      ]
-    },
     {
       "id": "5988852718",
       "title": "Product Manager",
@@ -54,21 +34,6 @@
       "createdAt": "2025-11-21T18:36:07Z",
       "descriptionSnippet": "As one of Canada’s largest and fastest growing cryptocurrency trading platforms, Ndax has set the bar high for the country’s fintech industry and is constantly leading the way in terms of security and innovation. We are on a mission to empower more Canadians to unlock the full potential of digital finance. To address the various needs in the Canadian cryptocurrency space, Ndax has assembled a multidisciplinary team with diverse backgrounds, including finance, technology, engineering, compliance…",
       "redirectUrl": "https://www.adzuna.ca/details/5508567386?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5986633942",
-      "title": "Product Manager",
-      "company": "Cleo Consulting",
-      "location": "Regent Park, City of Toronto",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 208000,
-      "salaryMax": 228800,
-      "createdAt": "2026-12-02T13:57:21Z",
-      "descriptionSnippet": "Assignment: RQ11945 - Product Manager - Senior Job Title: Product Manager Requisition (SS): RQ11945 Start Date: 2026-12-30 Client: Government Services Integration Cluster End Date: 2027-10-05 Office Location: 222 Jarvis St, Toronto Organization: Government Services Integration Cluster Ministry: Ministry of Public and Business Service Delivery and Procurement Business Days: 254.00 Onsite Must have: 5 years delivering high complex government or equivalent projects Has delivered or controlled com…",
-      "redirectUrl": "https://www.adzuna.ca/details/5986633942?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -135,6 +100,25 @@
       ]
     },
     {
+      "id": "5960293869",
+      "title": "Product Manager",
+      "company": "AfterQuery Experts",
+      "location": "Toronto, Ontario",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-11-10T07:43:55Z",
+      "descriptionSnippet": "AfterQuery is seeking experienced Product Managers to create and evaluate product-management reasoning challenges for our AI training modules. In this remote, flexible role, you will design realistic product scenarios — prioritization calls, spec reviews, stakeholder trade-offs — that test an AI model’s ability to reason like a strong PM, and grade model responses against real product judgment. Why Apply Competitive Compensation: attractive hourly rates that reward your specialized expertise In…",
+      "redirectUrl": "https://www.adzuna.ca/details/5960293869?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Testing",
+        "Stakeholder Management",
+        "Roadmapping"
+      ]
+    },
+    {
       "id": "5846356689",
       "title": "Product Manager",
       "company": "IPG",
@@ -152,22 +136,38 @@
       ]
     },
     {
-      "id": "5960293869",
+      "id": "5974910253",
       "title": "Product Manager",
-      "company": "AfterQuery Experts",
+      "company": "CGI",
       "location": "Toronto, Ontario",
       "category": "IT Jobs",
       "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-10T07:43:55Z",
-      "descriptionSnippet": "AfterQuery is seeking experienced Product Managers to create and evaluate product-management reasoning challenges for our AI training modules. In this remote, flexible role, you will design realistic product scenarios — prioritization calls, spec reviews, stakeholder trade-offs — that test an AI model’s ability to reason like a strong PM, and grade model responses against real product judgment. Why Apply Competitive Compensation: attractive hourly rates that reward your specialized expertise In…",
-      "redirectUrl": "https://www.adzuna.ca/details/5960293869?utm_medium=api&utm_source=3ebb75f8",
+      "salaryMin": 95000,
+      "salaryMax": 145000,
+      "createdAt": "2026-11-22T05:04:29Z",
+      "descriptionSnippet": "Position Description: We are seeking a senior product professional to manage and evolve insurance data products, support product strategy and growth, identify new opportunities, and monitor customer, market, and industry needs. This individual contributor role combines hands-on product management with strategic planning and stakeholder engagement across customers, business, operations, and technology teams. This role is hybrid and requires you to be at our downtown Toronto and/or client office …",
+      "redirectUrl": "https://www.adzuna.ca/details/5974910253?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": [
-        "Testing",
         "Stakeholder Management",
-        "Roadmapping"
+        "Product Strategy"
+      ]
+    },
+    {
+      "id": "5967607441",
+      "title": "Product Manager",
+      "company": "Altea Recruiting",
+      "location": "Canada",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 95000,
+      "salaryMax": 135000,
+      "createdAt": "2026-11-16T04:49:02Z",
+      "descriptionSnippet": "About the Role As a Product Manager, you will be responsible for defining, prioritizing, and delivering product initiatives that align with business goals and user needs. You will work closely with cross-functional teams to guide products through the full lifecycle, from discovery and planning to launch and iteration. This role is suited for professionals who are strategic, analytical, and comfortable balancing business, user, and technical considerations. Your Responsibilities • Define product…",
+      "redirectUrl": "https://www.adzuna.ca/details/5967607441?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Stakeholder Management"
       ]
     }
   ]
