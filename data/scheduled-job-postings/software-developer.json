@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:30:22.721Z",
+  "generatedAt": "2026-12-06T18:22:00.636Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -107,6 +107,21 @@
       ]
     },
     {
+      "id": "5862013778",
+      "title": "Software Developer",
+      "company": "GeoSpectrum Technologies, Inc",
+      "location": "Port Coquitlam, Greater Vancouver",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 80000,
+      "salaryMax": 130000,
+      "createdAt": "2026-08-30T04:26:10Z",
+      "descriptionSnippet": "International Submarine Engineering Location: Port Coquitlam, BC Workplace: Onsite About Us For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put - we make cool and innovative technology. We place gre…",
+      "redirectUrl": "https://www.adzuna.ca/details/5862013778?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
       "id": "5989780983",
       "title": "Software Developer",
       "company": "Societ Inc.",
@@ -122,21 +137,6 @@
       "extractedKeywords": [
         "Testing"
       ]
-    },
-    {
-      "id": "5862013778",
-      "title": "Software Developer",
-      "company": "GeoSpectrum Technologies, Inc",
-      "location": "Port Coquitlam, Greater Vancouver",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 80000,
-      "salaryMax": 130000,
-      "createdAt": "2026-08-30T04:26:10Z",
-      "descriptionSnippet": "International Submarine Engineering Location: Port Coquitlam, BC Workplace: Onsite About Us For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put - we make cool and innovative technology. We place gre…",
-      "redirectUrl": "https://www.adzuna.ca/details/5862013778?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
     },
     {
       "id": "5964636473",
