@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:22:00.636Z",
+  "generatedAt": "2026-12-07T23:26:44.599Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -49,6 +49,21 @@
       "createdAt": "2026-10-23T20:02:12Z",
       "descriptionSnippet": "Who We Are SWTCH is pioneering EV charging solutions for multifamily and commercial properties across North America. Since 2016, our team of entrepreneurs, energy professionals, and technologists has been focused on unlocking the social, economic, and environmental benefits of widespread EV adoption. Today, our solutions are deployed in tens of thousands of locations —many of which are low-to-moderate income housing—helping to make clean mobility accessible for all. With an expanding footprint …",
       "redirectUrl": "https://www.adzuna.ca/details/5939705083?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5993360190",
+      "title": "Product Manager",
+      "company": "BinSentry",
+      "location": "Kitchener, Waterloo region",
+      "category": "Engineering Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-07T07:53:35Z",
+      "descriptionSnippet": "About BinSentry BinSentry is an extremely fast-growing ag-tech company started here in KW. BinSentry is focused on providing solutions for the agriculture supply chain that help increase efficiency, reduce costs, and enhance profitability. As a leader in the use of artificial intelligence, BinSentry offers technology solutions that pair best-in-class optical sensors with user-friendly software to provide our customers with enhanced forecasting and decision-making capabilities. With our technolo…",
+      "redirectUrl": "https://www.adzuna.ca/details/5993360190?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -151,23 +166,6 @@
       "extractedKeywords": [
         "Stakeholder Management",
         "Product Strategy"
-      ]
-    },
-    {
-      "id": "5967607441",
-      "title": "Product Manager",
-      "company": "Altea Recruiting",
-      "location": "Canada",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 95000,
-      "salaryMax": 135000,
-      "createdAt": "2026-11-16T04:49:02Z",
-      "descriptionSnippet": "About the Role As a Product Manager, you will be responsible for defining, prioritizing, and delivering product initiatives that align with business goals and user needs. You will work closely with cross-functional teams to guide products through the full lifecycle, from discovery and planning to launch and iteration. This role is suited for professionals who are strategic, analytical, and comfortable balancing business, user, and technical considerations. Your Responsibilities • Define product…",
-      "redirectUrl": "https://www.adzuna.ca/details/5967607441?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Stakeholder Management"
       ]
     }
   ]
