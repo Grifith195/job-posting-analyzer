@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:38:10.795Z",
+  "generatedAt": "2026-12-10T00:25:37.245Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -7,21 +7,6 @@
     "resultsPerPage": 10
   },
   "jobs": [
-    {
-      "id": "5993596758",
-      "title": "Software Developer",
-      "company": "AIT Global inc.",
-      "location": "Woodbridge, York region",
-      "category": "Engineering Jobs",
-      "contractType": null,
-      "salaryMin": 62400,
-      "salaryMax": null,
-      "createdAt": "2026-12-07T13:58:47Z",
-      "descriptionSnippet": "Job Title: Software Developer Location: Woodbridge, ON Role Overview: Designs and implements custom software based on customer and project requirements. Programming assignments may involve PC and/or PLC's, and the integration of various third-party instrumentation or data acquisition devices. Integration stage will combine software with associated custom-built machine(s) and involve proving out mechanical, electrical, and software components to produce a fully functional system. Systems span a …",
-      "redirectUrl": "https://www.adzuna.ca/details/5993596758?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
     {
       "id": "5964989406",
       "title": "Software Developer",
@@ -56,6 +41,21 @@
         "Power BI",
         "Reporting"
       ]
+    },
+    {
+      "id": "5995396186",
+      "title": "Software Developer",
+      "company": "Salt",
+      "location": "Toronto, Ontario",
+      "category": "IT Jobs",
+      "contractType": "permanent",
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-08T23:09:36Z",
+      "descriptionSnippet": "We are looking for an experienced Software Engineer who combines strong technical expertise with a product-driven mindset, commercial awareness and a proactive approach to problem-solving. Key Responsibilities Product Development & Delivery Own engineering projects end to end, from problem discovery and solution design through to implementation and deployment. Independently scope, prioritize and estimate technical requirements to ensure timely delivery. Identify opportunities to deliver increme…",
+      "redirectUrl": "https://www.adzuna.ca/details/5995396186?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
     },
     {
       "id": "5345231455",
@@ -122,6 +122,21 @@
       ]
     },
     {
+      "id": "5862013778",
+      "title": "Software Developer",
+      "company": "GeoSpectrum Technologies, Inc",
+      "location": "Port Coquitlam, Greater Vancouver",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 80000,
+      "salaryMax": 130000,
+      "createdAt": "2026-08-30T04:26:10Z",
+      "descriptionSnippet": "International Submarine Engineering Location: Port Coquitlam, BC Workplace: Onsite About Us For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put - we make cool and innovative technology. We place gre…",
+      "redirectUrl": "https://www.adzuna.ca/details/5862013778?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
       "id": "5989780983",
       "title": "Software Developer",
       "company": "Societ Inc.",
@@ -137,21 +152,6 @@
       "extractedKeywords": [
         "Testing"
       ]
-    },
-    {
-      "id": "5862013778",
-      "title": "Software Developer",
-      "company": "GeoSpectrum Technologies, Inc",
-      "location": "Port Coquitlam, Greater Vancouver",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 80000,
-      "salaryMax": 130000,
-      "createdAt": "2026-08-30T04:26:10Z",
-      "descriptionSnippet": "International Submarine Engineering Location: Port Coquitlam, BC Workplace: Onsite About Us For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put - we make cool and innovative technology. We place gre…",
-      "redirectUrl": "https://www.adzuna.ca/details/5862013778?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
     },
     {
       "id": "5964636473",
