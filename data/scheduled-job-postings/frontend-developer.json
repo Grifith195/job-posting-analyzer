@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:25:37.245Z",
+  "generatedAt": "2026-12-11T02:57:36.891Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -7,6 +7,21 @@
     "resultsPerPage": 10
   },
   "jobs": [
+    {
+      "id": "5997377329",
+      "title": "Frontend Developer",
+      "company": "BUMP",
+      "location": "Nepean, Ottawa region",
+      "category": "IT Jobs",
+      "contractType": "permanent",
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-10T05:42:31Z",
+      "descriptionSnippet": "Job Description Job Description Company Description BUMP provides secure charitable lottery and fundraising platform solutions to most recognizable professional sports foundations and well-known and distinguished not-for-profits across North America. Our Mission is to be the most valued partner to charities and not-for-profits, providing fundraising products, services, and creativity, with the goal to maximize charitable revenue. Our Vision is to be the world's leader in fundraising solutions h…",
+      "redirectUrl": "https://www.adzuna.ca/details/5997377329?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
     {
       "id": "4801408437",
       "title": "Frontend Developer",
@@ -73,7 +88,7 @@
       "salaryMin": 60000,
       "salaryMax": 80000,
       "createdAt": "2026-11-23T09:11:56Z",
-      "descriptionSnippet": "Job Description Job Description About Us\\n Modall is a software development agency based in Uxbridge, Ontario. We are a high-performance team of five, partnering with large enterprises, professional athletes, startups, and Web3 pioneers. We build MVPs, AI applications, SaaS platforms, and mobile apps that push the boundaries of modern tech. \\n Our culture is startup-driven and ambitious. The founders have been building businesses together since 2019 and work with high intensity. We are looking …",
+      "descriptionSnippet": "Job Description Job Description About Us Modall is a software development agency based in Uxbridge, Ontario. We are a high-performance team of five, partnering with large enterprises, professional athletes, startups, and Web3 pioneers. We build MVPs, AI applications, SaaS platforms, and mobile apps that push the boundaries of modern tech. Our culture is startup-driven and ambitious. The founders have been building businesses together since 2019 and work with high intensity. We are looking for a…",
       "redirectUrl": "https://www.adzuna.ca/details/5976170859?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": [
@@ -163,21 +178,6 @@
       "createdAt": "2026-09-26T04:59:39Z",
       "descriptionSnippet": "At OneSpan , we specialize in digital identity and anti-fraud solutions that create exceptional and secure experiences. En tant que développeur front-end senior , vous jouerez un rôle clé dans la conception et la mise en œuvre des expériences Web qui sous-tendent les produits d’OneSpan en matière de contrats numériques et de signature électronique. Vous assumerez la responsabilité technique d’initiatives front-end complexes, contribuerez à définir l’architecture de l’interface utilisateur et le…",
       "redirectUrl": "https://www.adzuna.ca/details/5899464591?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5976168829",
-      "title": "Développeur(euse) frontend senior - Senior Frontend Developer",
-      "company": "OneSpan",
-      "location": "Montréal, Québec",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-23T09:09:30Z",
-      "descriptionSnippet": "Job Description Job Description:\\n\\n At OneSpan, we specialize in digital identity and anti-fraud solutions that create exceptional and secure experiences.\\n\\nEn tant que développeur front-end senior, vous jouerez un rôle clé dans la conception et la mise en œuvre des expériences Web qui sous-tendent les produits d'OneSpan en matière de contrats numériques et de signature électronique. Vous assumerez la responsabilité technique d'initiatives front-end complexes, contribuerez à définir l'archite…",
-      "redirectUrl": "https://www.adzuna.ca/details/5976168829?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     }

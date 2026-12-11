@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:25:37.245Z",
+  "generatedAt": "2026-12-11T02:57:36.891Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -18,7 +18,7 @@
       "salaryMax": 85000,
       "createdAt": "2026-11-27T09:14:23Z",
       "descriptionSnippet": "Job Description Job Description JOB SUMMARY & SCOPE This Position is to provide media (supplies) cost estimating and product recommendation support for opportunities provided by the sales teams. Position will also be responsible for partner management for the media suppliers in Canada, including the assessment and qualification of new vendor partners. KEY ACCOUNTABILITIES: Manage Media Vendors for Canada. Provide Pricing Estimates for Media Opportunities based on specifications or samples. Prov…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=gLw6OTD08RGlIsxci8HGXA&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=rpeRnw718RG-J7Typu4gbw&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -27,13 +27,13 @@
       "title": "Sr Product Manager - Patient Experience - SaaS, Clinical Healthcare",
       "company": "Sycle LLC",
       "location": "Vancouver, Greater Vancouver",
-      "category": "Accounting & Finance Jobs",
+      "category": "IT Jobs",
       "contractType": null,
       "salaryMin": 150000,
       "salaryMax": 190000,
       "createdAt": "2026-12-06T17:33:47Z",
-      "descriptionSnippet": "Job Description Job Description About Sycle\\n Sycle is a market-leading global SaaS company with the mission of facilitating the delivery of better hearing to the world. Founded in 2001, we have grown to be the leading practice management solution for audiology (hearing care) providers, with more than 65% market share. The Sycle practice management solution frees up valuable time so our customers can grow their businesses through delivering high-quality patient care and exceptional services tha…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5992717411?se=gLw6OTD08RGlIsxci8HGXA&utm_medium=api&utm_source=3ebb75f8&v=5DC65C6ED6A68D956EAF977687FD3F7F0279C025",
+      "descriptionSnippet": "Job Description Job Description About Sycle Sycle is a market-leading global SaaS company with the mission of facilitating the delivery of better hearing to the world. Founded in 2001, we have grown to be the leading practice management solution for audiology (hearing care) providers, with more than 65% market share. The Sycle practice management solution frees up valuable time so our customers can grow their businesses through delivering high-quality patient care and exceptional services that …",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5992717411?se=rpeRnw718RG-J7Typu4gbw&utm_medium=api&utm_source=3ebb75f8&v=5DC65C6ED6A68D956EAF977687FD3F7F0279C025",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -83,17 +83,17 @@
       "extractedKeywords": []
     },
     {
-      "id": "5993360190",
+      "id": "5975095870",
       "title": "Product Manager",
-      "company": "BinSentry",
-      "location": "Kitchener, Waterloo region",
-      "category": "Engineering Jobs",
+      "company": "Zortech Solutions",
+      "location": "Toronto, Ontario",
+      "category": "IT Jobs",
       "contractType": null,
       "salaryMin": null,
       "salaryMax": null,
-      "createdAt": "2026-12-07T07:53:35Z",
-      "descriptionSnippet": "About BinSentry BinSentry is an extremely fast-growing ag-tech company started here in KW. BinSentry is focused on providing solutions for the agriculture supply chain that help increase efficiency, reduce costs, and enhance profitability. As a leader in the use of artificial intelligence, BinSentry offers technology solutions that pair best-in-class optical sensors with user-friendly software to provide our customers with enhanced forecasting and decision-making capabilities. With our technolo…",
-      "redirectUrl": "https://www.adzuna.ca/details/5993360190?utm_medium=api&utm_source=3ebb75f8",
+      "createdAt": "2026-11-22T08:26:45Z",
+      "descriptionSnippet": "Job Description Job Description Title – Product Manager location – Toronto, ON Rate - $90/HR Submission Last Date – 2nd May, 2025, 4pm EST Description Responsibilities: Responsible for the product planning and execution throughout the product lifecycle, including: Gathering and prioritizing product and customer requirements Defining the product vision Ensuring that the product supports the com Skills Experience and Skill Set Requirements Key Responsibilities: - Act as the liaison between client…",
+      "redirectUrl": "https://www.adzuna.ca/details/5975095870?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -107,8 +107,23 @@
       "salaryMin": null,
       "salaryMax": null,
       "createdAt": "2026-10-17T07:38:31Z",
-      "descriptionSnippet": "Job Description Job Description Linedata is seeking an experienced Product Manager who combines direct commercial banking or lending experience with strategic product management expertise. \\n The ideal candidate began their career working in commercial lending, credit analysis, underwriting, loan origination, or credit risk within a bank or lending institution before transitioning into a Product Management role within financial technology. \\n We are looking for a commercially minded Product Man…",
+      "descriptionSnippet": "Job Description Job Description Linedata is seeking an experienced Product Manager who combines direct commercial banking or lending experience with strategic product management expertise. The ideal candidate began their career working in commercial lending, credit analysis, underwriting, loan origination, or credit risk within a bank or lending institution before transitioning into a Product Management role within financial technology. We are looking for a commercially minded Product Manager w…",
       "redirectUrl": "https://www.adzuna.ca/details/5932128939?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5993360190",
+      "title": "Product Manager",
+      "company": "BinSentry",
+      "location": "Kitchener, Waterloo region",
+      "category": "Engineering Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-07T07:53:35Z",
+      "descriptionSnippet": "About BinSentry BinSentry is an extremely fast-growing ag-tech company started here in KW. BinSentry is focused on providing solutions for the agriculture supply chain that help increase efficiency, reduce costs, and enhance profitability. As a leader in the use of artificial intelligence, BinSentry offers technology solutions that pair best-in-class optical sensors with user-friendly software to provide our customers with enhanced forecasting and decision-making capabilities. With our technolo…",
+      "redirectUrl": "https://www.adzuna.ca/details/5993360190?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -128,38 +143,19 @@
       "extractedKeywords": []
     },
     {
-      "id": "5830601802",
+      "id": "5976171876",
       "title": "Product Manager",
-      "company": "Upshop",
-      "location": "Mississauga, Peel region",
+      "company": "Starboard Recruitment",
+      "location": "Vancouver, Greater Vancouver",
       "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 100000,
-      "salaryMax": 130000,
-      "createdAt": "2026-08-06T11:10:52Z",
-      "descriptionSnippet": "Product Manager Role Overview Upshop is seeking a Product Manager responsible for helping define, build, and deliver product capabilities within Upshop’s retail operations platform. This role will partner closely with engineering, design, data, and customer-facing teams to develop solutions that help grocery retailers improve operational efficiency, reduce waste, and drive profitability. The Product Manager will work directly with customers and internal stakeholders to understand operational ch…",
-      "redirectUrl": "https://www.adzuna.ca/details/5830601802?utm_medium=api&utm_source=3ebb75f8",
+      "contractType": "contract",
+      "salaryMin": 249600,
+      "salaryMax": 280800,
+      "createdAt": "2026-11-23T09:15:11Z",
+      "descriptionSnippet": "Job Description Job Description Follow Starboard Recruitment on LinkedIn for ongoing job opportunities, market updates and advice: https://www.linkedin.com/company/starboard -recruitment Starboard Recruitment, on behalf of our client, is searching for an experienced Product Manager. Opportunity is with a leading Canada based tech company. Our team will reach out to qualified candidates and discuss in further detail. Job Responsibilities Conduct in-depth product discovery to identify user needs …",
+      "redirectUrl": "https://www.adzuna.ca/details/5976171876?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
-      "extractedKeywords": [
-        "Stakeholder Management"
-      ]
-    },
-    {
-      "id": "5846356689",
-      "title": "Product Manager",
-      "company": "IPG",
-      "location": "Truro, Colchester",
-      "category": "Sales Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-08-18T04:23:40Z",
-      "descriptionSnippet": "Position Description Title: Product Manager Department: Product Management Immediate Supervisor: VP Product Management and Customer Experience Status: Exempt Position Purpose: Lead the growth and success of an assigned product line by developing market-driven strategies, identifying new opportunities, and advancing product innovation. Through strong collaboration and customer engagement, this role helps drive sustainable revenue growth and long-term market leadership. Principal Accountabilities…",
-      "redirectUrl": "https://www.adzuna.ca/details/5846356689?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Communication"
-      ]
+      "extractedKeywords": []
     }
   ]
 }

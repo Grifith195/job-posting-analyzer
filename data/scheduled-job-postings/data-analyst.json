@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:25:37.245Z",
+  "generatedAt": "2026-12-11T02:57:36.891Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -12,13 +12,13 @@
       "title": "Safety Data Analyst",
       "company": "Armour Transportation Systems",
       "location": "Moncton, Westmorland",
-      "category": "Accounting & Finance Jobs",
+      "category": "Admin Jobs",
       "contractType": null,
       "salaryMin": null,
       "salaryMax": null,
       "createdAt": "2026-12-03T17:31:23Z",
-      "descriptionSnippet": "Job Description Job Description Description \\n Join the Armour Team Today! \\n Position Overview: To support the Safety Manager by collecting, organizing, analyzing and presenting safety-related information. The position provides accurate and timely reports, spreadsheets and presentation materials to help management monitor safety performance, identify trends and support informed decisions across the fleet and warehouse operations. \\n \\n Location : Dartmouth, NS or Moncton, NB\\n \\n \\n Schedule :…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5988664914?se=xgcTOTD08RGRfKSr9FXPPg&utm_medium=api&utm_source=3ebb75f8&v=8B514DC3AA9F38ABFCFF890E4F573789C59514D5",
+      "descriptionSnippet": "Job Description Job Description Description Join the Armour Team Today! Position Overview: To support the Safety Manager by collecting, organizing, analyzing and presenting safety-related information. The position provides accurate and timely reports, spreadsheets and presentation materials to help management monitor safety performance, identify trends and support informed decisions across the fleet and warehouse operations. Location : Dartmouth, NS or Moncton, NB Schedule : Monday - Friday | 8…",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5988664914?se=VIlPnw718RG-J7Typu4gbw&utm_medium=api&utm_source=3ebb75f8&v=8B514DC3AA9F38ABFCFF890E4F573789C59514D5",
       "source": "Adzuna",
       "extractedKeywords": [
         "Excel",
@@ -30,13 +30,13 @@
       "title": "Safety Data Analyst",
       "company": "Armour Transportation Systems",
       "location": "Dartmouth, Halifax region",
-      "category": "Accounting & Finance Jobs",
+      "category": "Admin Jobs",
       "contractType": null,
       "salaryMin": null,
       "salaryMax": null,
       "createdAt": "2026-12-03T17:35:07Z",
-      "descriptionSnippet": "Job Description Job Description Description \\n Join the Armour Team Today! \\n Position Overview: To support the Safety Manager by collecting, organizing, analyzing and presenting safety-related information. The position provides accurate and timely reports, spreadsheets and presentation materials to help management monitor safety performance, identify trends and support informed decisions across the fleet and warehouse operations. \\n \\n Location : Dartmouth, NS or Moncton, NB\\n \\n \\n Schedule :…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5988668297?se=xgcTOTD08RGRfKSr9FXPPg&utm_medium=api&utm_source=3ebb75f8&v=806044ABD51771B0B72A397F1ADEB74A9570374D",
+      "descriptionSnippet": "Job Description Job Description Description Join the Armour Team Today! Position Overview: To support the Safety Manager by collecting, organizing, analyzing and presenting safety-related information. The position provides accurate and timely reports, spreadsheets and presentation materials to help management monitor safety performance, identify trends and support informed decisions across the fleet and warehouse operations. Location : Dartmouth, NS or Moncton, NB Schedule : Monday - Friday | 8…",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5988668297?se=VIlPnw718RG-J7Typu4gbw&utm_medium=api&utm_source=3ebb75f8&v=806044ABD51771B0B72A397F1ADEB74A9570374D",
       "source": "Adzuna",
       "extractedKeywords": [
         "Excel",
@@ -88,6 +88,24 @@
       "source": "Adzuna",
       "extractedKeywords": [
         "Communication",
+        "Reporting"
+      ]
+    },
+    {
+      "id": "5996766342",
+      "title": "Data Analyst",
+      "company": "Ubisoft",
+      "location": "Montréal, Québec",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-09T20:50:01Z",
+      "descriptionSnippet": "Job Description As a Data Analyst and Data Builder at Ubisoft Montréal, you will build governed, certified data sets that people and artificial intelligence (AI) assistants can reliably use. Your work will help teams answer everyday questions without manual data extracts or one-off dashboards, such as who owns an application, what a service costs, or which services an incident affects. You’ll join our IT Operations team and report to Alexandre Bricet, Data Strategist. We support data governance…",
+      "redirectUrl": "https://www.adzuna.ca/details/5996766342?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Dashboarding",
         "Reporting"
       ]
     },
@@ -157,21 +175,6 @@
       "createdAt": "2026-05-12T16:34:49Z",
       "descriptionSnippet": "Data Analyst This position is with the Enterprise System Management (ESM) department. The position is with a team responsible to manage our company IT inventory and assets data. This data is critical for regulatory, operational, and efficiency purposes .As part of a team focused on rationalizing different legacy hardware asset and configuration management solutions into a single strategic platform, we are looking for a data analyst. The candidate will work closely with a broad range of stakehol…",
       "redirectUrl": "https://www.adzuna.ca/details/5727144132?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5972730547",
-      "title": "Data Analyst",
-      "company": "Navitas",
-      "location": "Belcarra, Greater Vancouver",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 60000,
-      "salaryMax": 70000,
-      "createdAt": "2026-11-20T05:02:30Z",
-      "descriptionSnippet": "Since 1994, Navitas has been a respected leader in global higher education. As pioneers in the university pathway sector, we have trusted partnerships with more than 30 forward-thinking universities in Australia, New Zealand, United States, Canada, United Kingdom, The Netherlands, United Arab Emirates, Singapore, and Sri Lanka. We provide our partners with access to resources and expertise to help drive large-scale initiatives that provide tangible, lasting benefits to students, faculty, staff,…",
-      "redirectUrl": "https://www.adzuna.ca/details/5972730547?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     }
