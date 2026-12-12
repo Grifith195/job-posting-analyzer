@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:57:36.891Z",
+  "generatedAt": "2026-12-12T02:57:23.505Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -7,21 +7,6 @@
     "resultsPerPage": 10
   },
   "jobs": [
-    {
-      "id": "5964989406",
-      "title": "Software Developer",
-      "company": "Zaber Technologies",
-      "location": "Greater Vancouver, British Columbia",
-      "category": "IT Jobs",
-      "contractType": "permanent",
-      "salaryMin": 83000,
-      "salaryMax": 135000,
-      "createdAt": "2026-11-13T17:27:24Z",
-      "descriptionSnippet": "Zaber is seeking a fast-learning and innovative Software Developer to write code that interacts with the physical world. This role involves tackling a range of challenging projects, including design, implementation, and project management. You’ll join our responsive and supportive software team, which engineers solutions for controlling robotics and motion control devices. The scope of our work includes both internal automation projects and customer-facing software. You’ll work in a caring and …",
-      "redirectUrl": "https://www.adzuna.ca/details/5964989406?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
     {
       "id": "5989905548",
       "title": "Software Developer",
@@ -167,6 +152,21 @@
       "createdAt": "2026-12-10T11:46:27Z",
       "descriptionSnippet": "Job Description Job Description Software Developer Salary: $80,000–$100,000 per year Location: Lacombe, Alberta – On-Site Position: Full-Time, Permanent The Opportunity Our client, an established organization within the food manufacturing industry, is seeking a Software Developer to join their team in Lacombe, Alberta. This is a hands-on development role focused on maintaining and enhancing business-critical applications, developing new solutions, improving system integrations, and supporting t…",
       "redirectUrl": "https://www.adzuna.ca/details/5998101893?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5862013778",
+      "title": "Software Developer",
+      "company": "GeoSpectrum Technologies, Inc",
+      "location": "Port Coquitlam, Greater Vancouver",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 80000,
+      "salaryMax": 130000,
+      "createdAt": "2026-08-30T04:26:10Z",
+      "descriptionSnippet": "International Submarine Engineering Location: Port Coquitlam, BC Workplace: Onsite About Us For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put - we make cool and innovative technology. We place gre…",
+      "redirectUrl": "https://www.adzuna.ca/details/5862013778?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     }

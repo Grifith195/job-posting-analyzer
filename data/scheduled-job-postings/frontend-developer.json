@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:57:36.891Z",
+  "generatedAt": "2026-12-12T02:57:23.505Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -39,6 +39,27 @@
         "React",
         "API",
         "Stakeholder Management"
+      ]
+    },
+    {
+      "id": "5998998180",
+      "title": "UI Frontend Developer",
+      "company": "Artech LLC",
+      "location": "Kanata, Ottawa region",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-10T23:44:27Z",
+      "descriptionSnippet": "Job Description Job Description Required Skills & Qualifications Strong hands-on development experience with Angular. Strong proficiency with TypeScript. Solid knowledge of JavaScript, HTML, and CSS. Experience integrating frontend applications with REST APIs. Understanding of modern frontend development practices and component-based architecture. Experience with Git, npm, and CI/CD workflows. Familiarity with automated frontend testing; Playwright experience is preferred. Strong troubleshootin…",
+      "redirectUrl": "https://www.adzuna.ca/details/5998998180?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "TypeScript",
+        "JavaScript",
+        "Git",
+        "API",
+        "Testing"
       ]
     },
     {
@@ -165,21 +186,6 @@
       "extractedKeywords": [
         "Dashboarding"
       ]
-    },
-    {
-      "id": "5899464591",
-      "title": "Développeur(euse) frontend senior - Senior Frontend Developer",
-      "company": "OneSpan",
-      "location": "Montréal, Québec",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-09-26T04:59:39Z",
-      "descriptionSnippet": "At OneSpan , we specialize in digital identity and anti-fraud solutions that create exceptional and secure experiences. En tant que développeur front-end senior , vous jouerez un rôle clé dans la conception et la mise en œuvre des expériences Web qui sous-tendent les produits d’OneSpan en matière de contrats numériques et de signature électronique. Vous assumerez la responsabilité technique d’initiatives front-end complexes, contribuerez à définir l’architecture de l’interface utilisateur et le…",
-      "redirectUrl": "https://www.adzuna.ca/details/5899464591?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
     }
   ]
 }
