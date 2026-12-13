@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:57:23.505Z",
+  "generatedAt": "2026-12-13T01:38:53.729Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -7,6 +7,36 @@
     "resultsPerPage": 10
   },
   "jobs": [
+    {
+      "id": "5980824846",
+      "title": "Media Product Manager/Estimator",
+      "company": "Peak Technologies",
+      "location": "Montréal, Québec",
+      "category": "Sales Jobs",
+      "contractType": null,
+      "salaryMin": 70000,
+      "salaryMax": 85000,
+      "createdAt": "2026-11-27T09:14:23Z",
+      "descriptionSnippet": "Job Description Job Description JOB SUMMARY & SCOPE This Position is to provide media (supplies) cost estimating and product recommendation support for opportunities provided by the sales teams. Position will also be responsible for partner management for the media suppliers in Canada, including the assessment and qualification of new vendor partners. KEY ACCOUNTABILITIES: Manage Media Vendors for Canada. Provide Pricing Estimates for Media Opportunities based on specifications or samples. Prov…",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=QtjF9JX28RGj6o5JssM-ew&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "6000238418",
+      "title": "Product Manager",
+      "company": "Valsoft Corporation",
+      "location": "Canada",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-11T17:00:34Z",
+      "descriptionSnippet": "About the Opportunity MONKEY Catering Platform is the leading catering technology platform and the core operating backbone of catering programs for restaurant brands, both in store and above store. Thousands of restaurants run on MONKEY, with more than $1B in transactions and 2M orders flowing through the platform every year. We work with brand partners running $100M catering operations as well as brands with only a few stores, and we serve both well. We're a healthy, growing business, and our …",
+      "redirectUrl": "https://www.adzuna.ca/details/6000238418?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
     {
       "id": "5988852718",
       "title": "Product Manager",
@@ -124,40 +154,6 @@
       "createdAt": "2026-08-06T11:10:52Z",
       "descriptionSnippet": "Product Manager Role Overview Upshop is seeking a Product Manager responsible for helping define, build, and deliver product capabilities within Upshop’s retail operations platform. This role will partner closely with engineering, design, data, and customer-facing teams to develop solutions that help grocery retailers improve operational efficiency, reduce waste, and drive profitability. The Product Manager will work directly with customers and internal stakeholders to understand operational ch…",
       "redirectUrl": "https://www.adzuna.ca/details/5830601802?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Stakeholder Management"
-      ]
-    },
-    {
-      "id": "5846356689",
-      "title": "Product Manager",
-      "company": "IPG",
-      "location": "Truro, Colchester",
-      "category": "Sales Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-08-18T04:23:40Z",
-      "descriptionSnippet": "Position Description Title: Product Manager Department: Product Management Immediate Supervisor: VP Product Management and Customer Experience Status: Exempt Position Purpose: Lead the growth and success of an assigned product line by developing market-driven strategies, identifying new opportunities, and advancing product innovation. Through strong collaboration and customer engagement, this role helps drive sustainable revenue growth and long-term market leadership. Principal Accountabilities…",
-      "redirectUrl": "https://www.adzuna.ca/details/5846356689?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Communication"
-      ]
-    },
-    {
-      "id": "5967607441",
-      "title": "Product Manager",
-      "company": "Altea Recruiting",
-      "location": "Canada",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 95000,
-      "salaryMax": 135000,
-      "createdAt": "2026-11-16T04:49:02Z",
-      "descriptionSnippet": "About the Role As a Product Manager, you will be responsible for defining, prioritizing, and delivering product initiatives that align with business goals and user needs. You will work closely with cross-functional teams to guide products through the full lifecycle, from discovery and planning to launch and iteration. This role is suited for professionals who are strategic, analytical, and comfortable balancing business, user, and technical considerations. Your Responsibilities • Define product…",
-      "redirectUrl": "https://www.adzuna.ca/details/5967607441?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": [
         "Stakeholder Management"

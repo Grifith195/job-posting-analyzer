@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:57:23.505Z",
+  "generatedAt": "2026-12-13T01:38:53.729Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -75,22 +75,7 @@
       "extractedKeywords": []
     },
     {
-      "id": "5983397733",
-      "title": "Software Developer",
-      "company": "ADGA Group Consultants Inc",
-      "location": "Ottawa, Ottawa region",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-30T09:06:57Z",
-      "descriptionSnippet": "Job Description Job Description Company Description ADGA Group is a Canadian-owned defence and security company that provides integrated, mission-critical technical solutions to Government and industry, specializing in C5ISRT, simulation and training, cyber and infrastructure security, and program delivery. With nearly 60 years of experience, ADGA supports federal clients and Canada’s intelligence and enforcement agencies through embedded teams, advisory services, and full project execution, ap…",
-      "redirectUrl": "https://www.adzuna.ca/details/5983397733?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5964636473",
+      "id": "6001437795",
       "title": "Software Developer",
       "company": "Prolim Global",
       "location": "Ottawa, Ottawa region",
@@ -98,9 +83,9 @@
       "contractType": "permanent",
       "salaryMin": null,
       "salaryMax": null,
-      "createdAt": "2026-11-13T09:01:16Z",
+      "createdAt": "2026-12-12T11:45:57Z",
       "descriptionSnippet": "Job Description Job Description Software Developer – Thales | Indeed Job Description Location: Ottawa, Ontario Work Arrangement: Hybrid – 3 days onsite per week Experience: 5 years relevant experience Work Authorization: Canadian Citizens & Permanent Residents only Job Summary We are seeking an experienced Software Developer to join the Thales team in Ottawa, Ontario. The ideal candidate will have strong hands-on experience in Python, C, and C++ , along with Java-based software development, mic…",
-      "redirectUrl": "https://www.adzuna.ca/details/5964636473?utm_medium=api&utm_source=3ebb75f8",
+      "redirectUrl": "https://www.adzuna.ca/details/6001437795?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": [
         "Python"
@@ -167,6 +152,21 @@
       "createdAt": "2026-08-30T04:26:10Z",
       "descriptionSnippet": "International Submarine Engineering Location: Port Coquitlam, BC Workplace: Onsite About Us For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put - we make cool and innovative technology. We place gre…",
       "redirectUrl": "https://www.adzuna.ca/details/5862013778?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5980823659",
+      "title": "Software Developer",
+      "company": "GeoSpectrum Technologies, Inc",
+      "location": "Port Coquitlam, Greater Vancouver",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-11-27T09:13:09Z",
+      "descriptionSnippet": "Job Description Job Description International Submarine Engineering Location: Port Coquitlam, BC Workplace: Onsite About Us For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put - we make cool and inn…",
+      "redirectUrl": "https://www.adzuna.ca/details/5980823659?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     }
