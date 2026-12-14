@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T01:38:53.729Z",
+  "generatedAt": "2026-12-14T01:26:19.079Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -18,7 +18,22 @@
       "salaryMax": 85000,
       "createdAt": "2026-11-27T09:14:23Z",
       "descriptionSnippet": "Job Description Job Description JOB SUMMARY & SCOPE This Position is to provide media (supplies) cost estimating and product recommendation support for opportunities provided by the sales teams. Position will also be responsible for partner management for the media suppliers in Canada, including the assessment and qualification of new vendor partners. KEY ACCOUNTABILITIES: Manage Media Vendors for Canada. Provide Pricing Estimates for Media Opportunities based on specifications or samples. Prov…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=QtjF9JX28RGj6o5JssM-ew&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=wkCOXV338RGj6o5JssM-ew&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5992717411",
+      "title": "Sr Product Manager - Patient Experience - SaaS, Clinical Healthcare",
+      "company": "Sycle LLC",
+      "location": "Vancouver, Greater Vancouver",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 150000,
+      "salaryMax": 190000,
+      "createdAt": "2026-12-06T17:33:47Z",
+      "descriptionSnippet": "Job Description Job Description About Sycle Sycle is a market-leading global SaaS company with the mission of facilitating the delivery of better hearing to the world. Founded in 2001, we have grown to be the leading practice management solution for audiology (hearing care) providers, with more than 65% market share. The Sycle practice management solution frees up valuable time so our customers can grow their businesses through delivering high-quality patient care and exceptional services that …",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5992717411?se=wkCOXV338RGj6o5JssM-ew&utm_medium=api&utm_source=3ebb75f8&v=5DC65C6ED6A68D956EAF977687FD3F7F0279C025",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -83,7 +98,7 @@
       "extractedKeywords": []
     },
     {
-      "id": "5932128939",
+      "id": "6002391740",
       "title": "Product Manager",
       "company": "Linedata",
       "location": "Toronto, Ontario",
@@ -91,9 +106,9 @@
       "contractType": null,
       "salaryMin": null,
       "salaryMax": null,
-      "createdAt": "2026-10-17T07:38:31Z",
+      "createdAt": "2026-12-13T05:42:18Z",
       "descriptionSnippet": "Job Description Job Description Linedata is seeking an experienced Product Manager who combines direct commercial banking or lending experience with strategic product management expertise. The ideal candidate began their career working in commercial lending, credit analysis, underwriting, loan origination, or credit risk within a bank or lending institution before transitioning into a Product Management role within financial technology. We are looking for a commercially minded Product Manager w…",
-      "redirectUrl": "https://www.adzuna.ca/details/5932128939?utm_medium=api&utm_source=3ebb75f8",
+      "redirectUrl": "https://www.adzuna.ca/details/6002391740?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -141,23 +156,6 @@
       "redirectUrl": "https://www.adzuna.ca/details/5976171876?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
-    },
-    {
-      "id": "5830601802",
-      "title": "Product Manager",
-      "company": "Upshop",
-      "location": "Mississauga, Peel region",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 100000,
-      "salaryMax": 130000,
-      "createdAt": "2026-08-06T11:10:52Z",
-      "descriptionSnippet": "Product Manager Role Overview Upshop is seeking a Product Manager responsible for helping define, build, and deliver product capabilities within Upshop’s retail operations platform. This role will partner closely with engineering, design, data, and customer-facing teams to develop solutions that help grocery retailers improve operational efficiency, reduce waste, and drive profitability. The Product Manager will work directly with customers and internal stakeholders to understand operational ch…",
-      "redirectUrl": "https://www.adzuna.ca/details/5830601802?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Stakeholder Management"
-      ]
     }
   ]
 }
