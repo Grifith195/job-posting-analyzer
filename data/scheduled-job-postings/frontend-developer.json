@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:26:19.079Z",
+  "generatedAt": "2026-12-15T07:09:43.530Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -118,6 +118,21 @@
       ]
     },
     {
+      "id": "6004557417",
+      "title": "Développeur·se Frontend / Frontend Developer",
+      "company": "Cloud Imperium Games Limited",
+      "location": "Montréal, Québec",
+      "category": "IT Jobs",
+      "contractType": "permanent",
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-14T23:11:55Z",
+      "descriptionSnippet": "-English Below- La connaissance de l'anglais est requise pour ce poste car le/la titulaire devra collaborer quotidiennement avec nos équipes des studios internationaux et participer à des réunions de travail qui se déroulent exclusivement en anglais. Cloud Imperium Games est une entreprise de développement de jeux vidéo de premier plan reconnue pour ses expériences de jeu innovantes et immersives. Nous nous consacrons à la création de jeux de haute qualité qui captivent et engagent les joueurs …",
+      "redirectUrl": "https://www.adzuna.ca/details/6004557417?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
       "id": "5981642332",
       "title": "Senior Frontend Developer (React) - ShareGate",
       "company": "ShareGate",
@@ -168,23 +183,6 @@
         "React",
         "JavaScript",
         "Node.js"
-      ]
-    },
-    {
-      "id": "5956813600",
-      "title": "Junior Frontend Developer, Custom Webshop Development",
-      "company": "Xsolla",
-      "location": "Montréal, Québec",
-      "category": "Engineering Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-07T05:12:45Z",
-      "descriptionSnippet": "ABOUT YOU You will build high-performance interfaces that power our promotional tools, segmentation dashboards, and real-time operational workflows used by game studios worldwide. This role requires strong technical skills, a product mindset, and a passion for crafting fast, elegant UIs at scale. À PROPOS DE VOUS Vous bâtirez des interfaces très performantes qui alimentent nos outils promotionnels, nos tableaux de bord de segmentation et nos flux de travail opérationnels en temps réel, utilisés…",
-      "redirectUrl": "https://www.adzuna.ca/details/5956813600?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Dashboarding"
       ]
     }
   ]
