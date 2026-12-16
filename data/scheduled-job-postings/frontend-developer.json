@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:35:05.445Z",
+  "generatedAt": "2026-12-16T19:43:19.127Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -133,6 +133,21 @@
       "extractedKeywords": []
     },
     {
+      "id": "6006172154",
+      "title": "Développeur·se Frontend / Frontend Developer",
+      "company": "Cloud Imperium Games",
+      "location": "Montréal, Québec",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-16T05:28:30Z",
+      "descriptionSnippet": "We are a crowdfunded company and have a dedicated and enthusiastic community of backers who are helping us create the “Best Damn Space Sim Ever”. We want to build the best we can deliver and we believe wholeheartedly in the value of exceptional diverse talent. -English Below- La connaissance de l'anglais est requise pour ce poste car le/la titulaire devra collaborer quotidiennement avec nos équipes des studios internationaux et participer à des réunions de travail qui se déroulent exclusivement…",
+      "redirectUrl": "https://www.adzuna.ca/details/6006172154?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
       "id": "5981642332",
       "title": "Senior Frontend Developer (React) - ShareGate",
       "company": "ShareGate",
@@ -164,25 +179,6 @@
       "source": "Adzuna",
       "extractedKeywords": [
         "React"
-      ]
-    },
-    {
-      "id": "5981640939",
-      "title": "Senior Frontend Developer - React/Node.js",
-      "company": "Capco",
-      "location": "Toronto, Ontario",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 118000,
-      "salaryMax": 152000,
-      "createdAt": "2026-11-28T04:51:08Z",
-      "descriptionSnippet": "Build engaging digital experiences. Create modern web applications. Bring great user experiences to life. The Role We are looking for a talented Senior Frontend Developer with 6 years of professional software development experience to join Capco's Technology & Engineering practice in Toronto. In this role, you will focus primarily on designing, developing and enhancing modern web applications using React, Node.js and JavaScript. You will play an important role in building responsive, reliable a…",
-      "redirectUrl": "https://www.adzuna.ca/details/5981640939?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "React",
-        "JavaScript",
-        "Node.js"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:35:05.445Z",
+  "generatedAt": "2026-12-16T19:43:19.127Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -18,45 +18,13 @@
       "salaryMax": null,
       "createdAt": "2026-12-14T17:40:50Z",
       "descriptionSnippet": "Job Description Job Description Role and Responsibilities: Interface with business stakeholders, understand their data and analytics needs, establish requirement in alignment with data product owners and align on delivery plan. Lead discovery of the current reporting and data landscape: inventory sources, ETL processes, upstream/downstream dependencies, and existing metrics/definition Translate stakeholder requirements and current-state findings into a target pipeline design (batch and near-rea…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6004191586?se=9KhfEQr58RGqHfzX757Zeg&utm_medium=api&utm_source=3ebb75f8&v=FAFE2406DF9FE23B88BA8397DF9957A447AE2880",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6004191586?se=zvgW8oj58RGPc_XzyBVRNw&utm_medium=api&utm_source=3ebb75f8&v=FAFE2406DF9FE23B88BA8397DF9957A447AE2880",
       "source": "Adzuna",
       "extractedKeywords": [
         "Reporting",
         "Stakeholder Management",
         "Metrics"
       ]
-    },
-    {
-      "id": "6003902732",
-      "title": "Data Analyst - Spreadsheet Specialist",
-      "company": "Default Project",
-      "location": "Canada",
-      "category": "IT Jobs",
-      "contractType": "contract",
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-14T11:44:50Z",
-      "descriptionSnippet": "Job Description Job Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Data Analysts & Spreadsheet Specialists (Must own MacBook) Type: Contract Compensation: $50–$60/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Complete and narrate real data analysis an…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6003902732?se=9KhfEQr58RGqHfzX757Zeg&utm_medium=api&utm_source=3ebb75f8&v=C8BDA3AB7F9E3DC46DB97A2C769635A86B793BC9",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Excel"
-      ]
-    },
-    {
-      "id": "5970374186",
-      "title": "Data Analyst - Insights Specialist",
-      "company": "Default Project",
-      "location": "Canada",
-      "category": "IT Jobs",
-      "contractType": "contract",
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-18T09:03:30Z",
-      "descriptionSnippet": "Job Description Job Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Analyst / Insights Experts Type: Contract Compensation: $80–$160/hour Location: Remote Role Responsibilities Review and assess domain-specific documents for quality, accuracy, and relevance. Provide structured f…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5970374186?se=9KhfEQr58RGqHfzX757Zeg&utm_medium=api&utm_source=3ebb75f8&v=ABAB34920815E8F7953F97B5C5D85B4C3316E538",
-      "source": "Adzuna",
-      "extractedKeywords": []
     },
     {
       "id": "5703538141",
@@ -124,6 +92,23 @@
       ]
     },
     {
+      "id": "6005337252",
+      "title": "Data Analyst",
+      "company": "CYNET SYSTEMS",
+      "location": "Oliver, Edmonton",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 135200,
+      "salaryMax": 145600,
+      "createdAt": "2026-12-15T14:01:46Z",
+      "descriptionSnippet": "Pay Range: $65.00hr - $70.00hr Job Overview: A Data Analyst provides expertise in instrumentation and data collection, data-driven storytelling, statistical analysis, modelling, and data visualizations, developing data policies and governance standards, and developing service analytics standards and practices (inclusive of both digital and non-digital service implementation). The role creates plans and strategies that will identify the various linkages between new and existing data forms, resul…",
+      "redirectUrl": "https://www.adzuna.ca/details/6005337252?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Data Visualization"
+      ]
+    },
+    {
       "id": "5988631527",
       "title": "Data Analyst",
       "company": "neurohire.ai",
@@ -179,6 +164,24 @@
         "Dashboarding",
         "Reporting",
         "Data Visualization"
+      ]
+    },
+    {
+      "id": "5743725288",
+      "title": "Data Analyst",
+      "company": "Sapsol Technologies Inc",
+      "location": "Winnipeg region, Manitoba",
+      "category": "IT Jobs",
+      "contractType": "contract",
+      "salaryMin": 60,
+      "salaryMax": 65,
+      "createdAt": "2026-05-28T16:23:55Z",
+      "descriptionSnippet": "You will support a critical operational reporting and data initiative within a university environment. This role focuses on modernizing legacy reporting systems, improving data access, and enabling better decision-making across faculties and departments. Responsibilities Analyze legacy PHP applications with embedded SQL to understand system logic Reverse engineer reports to identify data sources, dependencies, and requirements Develop SQL queries and data extracts to support reporting needs Red…",
+      "redirectUrl": "https://www.adzuna.ca/details/5743725288?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "SQL",
+        "Reporting"
       ]
     }
   ]
