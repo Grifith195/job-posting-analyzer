@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:59:12.510Z",
+  "generatedAt": "2026-12-19T15:15:15.412Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -18,10 +18,45 @@
       "salaryMax": null,
       "createdAt": "2026-12-17T04:33:08Z",
       "descriptionSnippet": "Job Description Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver …",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6008028457?se=-nzY9_v68RG16KWzneXHxQ&utm_medium=api&utm_source=3ebb75f8&v=F1C8EEA1458BC5AF6F84EE182B473D9D671198EE",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6008028457?se=5rCT_r778RGfLuwQO5t2CQ&utm_medium=api&utm_source=3ebb75f8&v=F1C8EEA1458BC5AF6F84EE182B473D9D671198EE",
       "source": "Adzuna",
       "extractedKeywords": [
         "Communication"
+      ]
+    },
+    {
+      "id": "5977217920",
+      "title": "Senior Security Software Developer",
+      "company": "CIRA",
+      "location": "Ottawa, Ottawa region",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-11-24T09:05:20Z",
+      "descriptionSnippet": "Job Description Job Description Join the Cyber-DNS team at CIRA and play a key role in advancing Canada’s cybersecurity and DNS infrastructure! Our Cyber-DNS team is dedicated to protecting Canadians online by delivering cutting-edge solutions. You'll help shape the next generation of CIRA's security product portfolio. That means working across the full stack of cybersecurity, such as how organizations detect, investigate, and respond to threats, building toward more intelligent and integrated …",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5977217920?se=5rCT_r778RGfLuwQO5t2CQ&utm_medium=api&utm_source=3ebb75f8&v=09D2ED1469EB8B8366251124938E4111F776AA31",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "6010058476",
+      "title": "Software Developer",
+      "company": "vTech Solution",
+      "location": "Ontario, Canada",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 145600,
+      "salaryMax": 166400,
+      "createdAt": "2026-12-18T14:02:11Z",
+      "descriptionSnippet": "Job Summary: The Intermediate Software Developer will design, develop, test, and maintain high-quality Java-based applications and microservices within an Agile environment. The role involves full lifecycle software development, cloud integration, business rules implementation, and collaboration with cross-functional teams to deliver scalable, accessible, and compliant solutions primarily serving public sector platforms. Responsibilities: Design, develop, test, and maintain Java applications us…",
+      "redirectUrl": "https://www.adzuna.ca/details/6010058476?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Testing",
+        "Agile",
+        "Communication",
+        "Stakeholder Management"
       ]
     },
     {
@@ -134,36 +169,6 @@
       "createdAt": "2026-12-10T11:46:27Z",
       "descriptionSnippet": "Job Description Job Description Software Developer Salary: $80,000–$100,000 per year Location: Lacombe, Alberta – On-Site Position: Full-Time, Permanent The Opportunity Our client, an established organization within the food manufacturing industry, is seeking a Software Developer to join their team in Lacombe, Alberta. This is a hands-on development role focused on maintaining and enhancing business-critical applications, developing new solutions, improving system integrations, and supporting t…",
       "redirectUrl": "https://www.adzuna.ca/details/5998101893?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5862013778",
-      "title": "Software Developer",
-      "company": "GeoSpectrum Technologies, Inc",
-      "location": "Port Coquitlam, Greater Vancouver",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 80000,
-      "salaryMax": 130000,
-      "createdAt": "2026-08-30T04:26:10Z",
-      "descriptionSnippet": "International Submarine Engineering Location: Port Coquitlam, BC Workplace: Onsite About Us For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put - we make cool and innovative technology. We place gre…",
-      "redirectUrl": "https://www.adzuna.ca/details/5862013778?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5980823659",
-      "title": "Software Developer",
-      "company": "GeoSpectrum Technologies, Inc",
-      "location": "Port Coquitlam, Greater Vancouver",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-27T09:13:09Z",
-      "descriptionSnippet": "Job Description Job Description International Submarine Engineering Location: Port Coquitlam, BC Workplace: Onsite About Us For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put - we make cool and inn…",
-      "redirectUrl": "https://www.adzuna.ca/details/5980823659?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     }
