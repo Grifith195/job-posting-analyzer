@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:15:15.412Z",
+  "generatedAt": "2026-12-20T15:29:01.018Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -18,26 +18,11 @@
       "salaryMax": null,
       "createdAt": "2026-12-17T04:33:08Z",
       "descriptionSnippet": "Job Description Introduction At IBM Software, we transform client challenges into solutions. Building the world’s leading AI-powered, cloud-native products that shape the future of business and society. Our legacy of innovation creates endless opportunities for IBMers to learn, grow, and make an impact on a global scale. Working in Software means joining a team fueled by curiosity and collaboration. You’ll work with diverse technologies, partners, and industries to design, develop, and deliver …",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6008028457?se=5rCT_r778RGfLuwQO5t2CQ&utm_medium=api&utm_source=3ebb75f8&v=F1C8EEA1458BC5AF6F84EE182B473D9D671198EE",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6008028457?se=olMMFYr88RGxbO_AxlICjg&utm_medium=api&utm_source=3ebb75f8&v=F1C8EEA1458BC5AF6F84EE182B473D9D671198EE",
       "source": "Adzuna",
       "extractedKeywords": [
         "Communication"
       ]
-    },
-    {
-      "id": "5977217920",
-      "title": "Senior Security Software Developer",
-      "company": "CIRA",
-      "location": "Ottawa, Ottawa region",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-24T09:05:20Z",
-      "descriptionSnippet": "Job Description Job Description Join the Cyber-DNS team at CIRA and play a key role in advancing Canada’s cybersecurity and DNS infrastructure! Our Cyber-DNS team is dedicated to protecting Canadians online by delivering cutting-edge solutions. You'll help shape the next generation of CIRA's security product portfolio. That means working across the full stack of cybersecurity, such as how organizations detect, investigate, and respond to threats, building toward more intelligent and integrated …",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5977217920?se=5rCT_r778RGfLuwQO5t2CQ&utm_medium=api&utm_source=3ebb75f8&v=09D2ED1469EB8B8366251124938E4111F776AA31",
-      "source": "Adzuna",
-      "extractedKeywords": []
     },
     {
       "id": "6010058476",
@@ -90,21 +75,6 @@
       "extractedKeywords": [
         "TypeScript"
       ]
-    },
-    {
-      "id": "5918504994",
-      "title": "Software Developer",
-      "company": "Company not listed",
-      "location": "Vaughan, York region",
-      "category": "IT Jobs",
-      "contractType": "permanent",
-      "salaryMin": 100006,
-      "salaryMax": 100006,
-      "createdAt": "2026-10-08T01:35:56Z",
-      "descriptionSnippet": "Employer: DECISION TREE TECHNOLOGY Location: 228 Centennial Ln, Concord, ONL4K 0G7 Position: Software Developer NOC: 21232 – Software Developers and Programmers Job Type: Permanent, Full-Time Hours of Work: 30 hours per week (approximately 6 hours per day, Monday to Friday) Wage: CAD $48.08 per hour About Us DECISION TREE TECHNOLOGY is a technology solutions company specializing in the design, development, and deployment of modern business software applications. We are committed to delivering i…",
-      "redirectUrl": "https://www.adzuna.ca/details/5918504994?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
     },
     {
       "id": "6001437795",
@@ -169,6 +139,36 @@
       "createdAt": "2026-12-10T11:46:27Z",
       "descriptionSnippet": "Job Description Job Description Software Developer Salary: $80,000–$100,000 per year Location: Lacombe, Alberta – On-Site Position: Full-Time, Permanent The Opportunity Our client, an established organization within the food manufacturing industry, is seeking a Software Developer to join their team in Lacombe, Alberta. This is a hands-on development role focused on maintaining and enhancing business-critical applications, developing new solutions, improving system integrations, and supporting t…",
       "redirectUrl": "https://www.adzuna.ca/details/5998101893?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5980823659",
+      "title": "Software Developer",
+      "company": "GeoSpectrum Technologies, Inc",
+      "location": "Port Coquitlam, Greater Vancouver",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-11-27T09:13:09Z",
+      "descriptionSnippet": "Job Description Job Description International Submarine Engineering Location: Port Coquitlam, BC Workplace: Onsite About Us For over 50 years, International Submarine Engineering (ISE) has been a world leader in the production of manned and unmanned underwater vehicles. ISE offers a workplace where you will have an opportunity to contribute to cutting-edge technology from concept to delivery. We design, engineer and manufacture state-of-the-art subsea vehicles. Simply put - we make cool and inn…",
+      "redirectUrl": "https://www.adzuna.ca/details/5980823659?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "6008106430",
+      "title": "Software Developer",
+      "company": "Cronometer Software Inc",
+      "location": "Revelstoke, Columbia-Shuswap",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 90000,
+      "salaryMax": 120000,
+      "createdAt": "2026-12-17T05:33:45Z",
+      "descriptionSnippet": "Software Developer – Nutrition Intelligence Team Cronometer is the most accurate, comprehensive nutrition tracking app on the market. We empower people to make informed decisions about their health and wellness with data they can trust. With over 17 million users and growing fast, we're passionate about building world-class tools that support better health outcomes. We are looking for an experienced software developer to join our Nutrition Intelligence Team. The team operates at the intersectio…",
+      "redirectUrl": "https://www.adzuna.ca/details/6008106430?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     }
