@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:29:01.018Z",
+  "generatedAt": "2026-12-21T19:35:44.452Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -18,7 +18,7 @@
       "salaryMax": null,
       "createdAt": "2026-12-11T23:41:17Z",
       "descriptionSnippet": "Job Description Job Description Role and Responsibilities: Interface with business stakeholders, understand their data and analytics needs, establish requirement in alignment with data product owners and align on delivery plan. Lead discovery of the current reporting and data landscape: inventory sources, ETL processes, upstream/downstream dependencies, and existing metrics/definition Translate stakeholder requirements and current-state findings into a target pipeline design (batch and near-rea…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6000633519?se=_NAvFYr88RGDYYfaVJH30w&utm_medium=api&utm_source=3ebb75f8&v=68C60FC0C8CA5ED2DE1B076C268A76AAA36FB9FA",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6000633519?se=cHo4t3X98RGnXsKDd3zf8A&utm_medium=api&utm_source=3ebb75f8&v=68C60FC0C8CA5ED2DE1B076C268A76AAA36FB9FA",
       "source": "Adzuna",
       "extractedKeywords": [
         "Reporting",
@@ -37,7 +37,7 @@
       "salaryMax": null,
       "createdAt": "2026-12-18T17:54:17Z",
       "descriptionSnippet": "Job Description Job Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Data Analysts & Spreadsheet Specialists (Must own MacBook) Type: Contract Compensation: $50–$60/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Complete and narrate real data analysis an…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6010267606?se=_NAvFYr88RGDYYfaVJH30w&utm_medium=api&utm_source=3ebb75f8&v=CA5A986787FDFE61B954623B1244070F9F59A116",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6010267606?se=cHo4t3X98RGnXsKDd3zf8A&utm_medium=api&utm_source=3ebb75f8&v=CA5A986787FDFE61B954623B1244070F9F59A116",
       "source": "Adzuna",
       "extractedKeywords": [
         "Excel"
@@ -54,7 +54,7 @@
       "salaryMax": null,
       "createdAt": "2026-12-18T17:48:19Z",
       "descriptionSnippet": "Job Description Job Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Analyst / Insights Experts Type: Contract Compensation: $80–$160/hour Location: Remote Role Responsibilities Review and assess domain-specific documents for quality, accuracy, and relevance. Provide structured f…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6010260874?se=_NAvFYr88RGDYYfaVJH30w&utm_medium=api&utm_source=3ebb75f8&v=495B771D73D77C3CD3F80109CA2AC3B411A38FFB",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6010260874?se=cHo4t3X98RGnXsKDd3zf8A&utm_medium=api&utm_source=3ebb75f8&v=495B771D73D77C3CD3F80109CA2AC3B411A38FFB",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -87,41 +87,6 @@
       "redirectUrl": "https://www.adzuna.ca/details/5703538140?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
-    },
-    {
-      "id": "6005337355",
-      "title": "Data Analyst",
-      "company": "Teckhorizon Inc",
-      "location": "Downtown, Edmonton",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 135200,
-      "salaryMax": 135200,
-      "createdAt": "2026-12-15T14:01:49Z",
-      "descriptionSnippet": "Our Client is seeking an experienced Data Analyst with strong expertise in Power BI, procurement and spend analytics, data transformation, statistical analysis, and business intelligence. The successful candidate will develop analytical solutions, automate reporting workflows, and translate complex datasets into actionable business insights to support strategic decision-making. Key Responsibilities Collect, clean, transform, and analyze complex datasets to ensure data quality and generate actio…",
-      "redirectUrl": "https://www.adzuna.ca/details/6005337355?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Power BI",
-        "Reporting"
-      ]
-    },
-    {
-      "id": "6003984386",
-      "title": "Data Analyst",
-      "company": "J M Group Inc",
-      "location": "Toronto, Ontario",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-14T14:02:58Z",
-      "descriptionSnippet": "Must have 8 years of Business domain experience as a Data Analyst experience of client facing products Key skills required Data analysis and data mapping lineage Data modelling conceptual logical and physical Extensive hands-on use of AI tool seg GenAI assistants and coding copilots to accelerate analysis mapping documentation and validation Data hub experience eg designing sourcing and onboarding data into a data hub or platform SQL Mongo DB experience EDL environments is a plus Metadata docum…",
-      "redirectUrl": "https://www.adzuna.ca/details/6003984386?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "SQL"
-      ]
     },
     {
       "id": "6005337252",
@@ -176,6 +141,44 @@
         "Excel",
         "Power BI",
         "Dashboarding",
+        "Reporting"
+      ]
+    },
+    {
+      "id": "6005337163",
+      "title": "Data Analyst",
+      "company": "vTech Solution",
+      "location": "Alberta, Canada",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 99840,
+      "salaryMax": 124800,
+      "createdAt": "2026-12-15T14:01:40Z",
+      "descriptionSnippet": "Job Summary: The Data Analyst role involves collecting, transforming, and analyzing complex datasets to generate actionable business insights. This position requires expertise in data visualization, statistical analysis, data governance, and procurement analytics to support service delivery improvements both online and offline. The analyst will develop dashboards, reports, and data models to enable informed decision-making and optimize spending. Responsibilities: Collect, clean, and transform c…",
+      "redirectUrl": "https://www.adzuna.ca/details/6005337163?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Dashboarding",
+        "Reporting",
+        "Data Visualization"
+      ]
+    },
+    {
+      "id": "6010179772",
+      "title": "Data Analyst",
+      "company": "Valard Construction",
+      "location": "Edmonton, Edmonton region",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-18T17:09:28Z",
+      "descriptionSnippet": "Our Project Controls & Analytics group is currently looking to add a Data Analyst to our growing team, based in Edmonton, AB (or possibly remote with some travel to Edmonton). Reporting to the Manager, Data Analytics & Automated Reporting, we are looking for someone with Power BI, SQL and project controls reporting experience, ideally in construction, utilities or EPC, to work with data end to end: building the ETL/ELT to bring in data not yet in the warehouse, designing the data objects behind…",
+      "redirectUrl": "https://www.adzuna.ca/details/6010179772?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "SQL",
+        "Power BI",
         "Reporting"
       ]
     }

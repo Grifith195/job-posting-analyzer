@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:29:01.018Z",
+  "generatedAt": "2026-12-21T19:35:44.452Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -18,7 +18,7 @@
       "salaryMax": 85000,
       "createdAt": "2026-11-27T09:14:23Z",
       "descriptionSnippet": "Job Description Job Description JOB SUMMARY & SCOPE This Position is to provide media (supplies) cost estimating and product recommendation support for opportunities provided by the sales teams. Position will also be responsible for partner management for the media suppliers in Canada, including the assessment and qualification of new vendor partners. KEY ACCOUNTABILITIES: Manage Media Vendors for Canada. Provide Pricing Estimates for Media Opportunities based on specifications or samples. Prov…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=skBkFYr88RGwN54JNIhGXg&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=WlBat3X98RGyMagwGNGV9w&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -64,21 +64,6 @@
       "createdAt": "2025-11-21T18:36:07Z",
       "descriptionSnippet": "As one of Canada’s largest and fastest growing cryptocurrency trading platforms, Ndax has set the bar high for the country’s fintech industry and is constantly leading the way in terms of security and innovation. We are on a mission to empower more Canadians to unlock the full potential of digital finance. To address the various needs in the Canadian cryptocurrency space, Ndax has assembled a multidisciplinary team with diverse backgrounds, including finance, technology, engineering, compliance…",
       "redirectUrl": "https://www.adzuna.ca/details/5508567386?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5975095870",
-      "title": "Product Manager",
-      "company": "Zortech Solutions",
-      "location": "Toronto, Ontario",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-11-22T08:26:45Z",
-      "descriptionSnippet": "Job Description Job Description Title – Product Manager location – Toronto, ON Rate - $90/HR Submission Last Date – 2nd May, 2025, 4pm EST Description Responsibilities: Responsible for the product planning and execution throughout the product lifecycle, including: Gathering and prioritizing product and customer requirements Defining the product vision Ensuring that the product supports the com Skills Experience and Skill Set Requirements Key Responsibilities: - Act as the liaison between client…",
-      "redirectUrl": "https://www.adzuna.ca/details/5975095870?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -157,6 +142,23 @@
       "source": "Adzuna",
       "extractedKeywords": [
         "Stakeholder Management"
+      ]
+    },
+    {
+      "id": "5846356689",
+      "title": "Product Manager",
+      "company": "IPG",
+      "location": "Truro, Colchester",
+      "category": "Sales Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-08-18T04:23:40Z",
+      "descriptionSnippet": "Position Description Title: Product Manager Department: Product Management Immediate Supervisor: VP Product Management and Customer Experience Status: Exempt Position Purpose: Lead the growth and success of an assigned product line by developing market-driven strategies, identifying new opportunities, and advancing product innovation. Through strong collaboration and customer engagement, this role helps drive sustainable revenue growth and long-term market leadership. Principal Accountabilities…",
+      "redirectUrl": "https://www.adzuna.ca/details/5846356689?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Communication"
       ]
     }
   ]
