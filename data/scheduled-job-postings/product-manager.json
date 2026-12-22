@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:35:44.452Z",
+  "generatedAt": "2026-12-22T17:18:35.721Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -18,7 +18,7 @@
       "salaryMax": 85000,
       "createdAt": "2026-11-27T09:14:23Z",
       "descriptionSnippet": "Job Description Job Description JOB SUMMARY & SCOPE This Position is to provide media (supplies) cost estimating and product recommendation support for opportunities provided by the sales teams. Position will also be responsible for partner management for the media suppliers in Canada, including the assessment and qualification of new vendor partners. KEY ACCOUNTABILITIES: Manage Media Vendors for Canada. Provide Pricing Estimates for Media Opportunities based on specifications or samples. Prov…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=WlBat3X98RGyMagwGNGV9w&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=puEFuSv-8RGwR-gctU1baw&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -68,6 +68,21 @@
       "extractedKeywords": []
     },
     {
+      "id": "6016089094",
+      "title": "Product Manager",
+      "company": "Zortech Solutions",
+      "location": "Toronto, Ontario",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-21T12:22:49Z",
+      "descriptionSnippet": "Job Description Job Description Title – Product Manager location – Toronto, ON Rate - $90/HR Submission Last Date – 2nd May, 2025, 4pm EST Description Responsibilities: Responsible for the product planning and execution throughout the product lifecycle, including: Gathering and prioritizing product and customer requirements Defining the product vision Ensuring that the product supports the com Skills Experience and Skill Set Requirements Key Responsibilities: - Act as the liaison between client…",
+      "redirectUrl": "https://www.adzuna.ca/details/6016089094?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
       "id": "6002391740",
       "title": "Product Manager",
       "company": "Linedata",
@@ -79,21 +94,6 @@
       "createdAt": "2026-12-13T05:42:18Z",
       "descriptionSnippet": "Job Description Job Description Linedata is seeking an experienced Product Manager who combines direct commercial banking or lending experience with strategic product management expertise. The ideal candidate began their career working in commercial lending, credit analysis, underwriting, loan origination, or credit risk within a bank or lending institution before transitioning into a Product Management role within financial technology. We are looking for a commercially minded Product Manager w…",
       "redirectUrl": "https://www.adzuna.ca/details/6002391740?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "5993360190",
-      "title": "Product Manager",
-      "company": "BinSentry",
-      "location": "Kitchener, Waterloo region",
-      "category": "Engineering Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-07T07:53:35Z",
-      "descriptionSnippet": "About BinSentry BinSentry is an extremely fast-growing ag-tech company started here in KW. BinSentry is focused on providing solutions for the agriculture supply chain that help increase efficiency, reduce costs, and enhance profitability. As a leader in the use of artificial intelligence, BinSentry offers technology solutions that pair best-in-class optical sensors with user-friendly software to provide our customers with enhanced forecasting and decision-making capabilities. With our technolo…",
-      "redirectUrl": "https://www.adzuna.ca/details/5993360190?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     },
