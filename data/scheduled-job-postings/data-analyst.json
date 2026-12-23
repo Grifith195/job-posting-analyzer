@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:18:35.721Z",
+  "generatedAt": "2026-12-23T16:56:25.689Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -18,7 +18,7 @@
       "salaryMax": null,
       "createdAt": "2026-12-20T12:52:04Z",
       "descriptionSnippet": "Job Description 161 Bay Street (93021), Canada, Toronto,Toronto, Ontario,Principal Data Analyst\\n \\n About Capital One Canada \\n \\n For 30 years, we’ve been on a mission to change banking for good. We challenge the traditional bank stereotype, fostering a culture where innovation thrives and bold ideas are celebrated. \\n We pair data-driven strategy with the autonomy to take ownership of complex, high-impact challenges. \\n You’ll be encouraged to own your work from end-to-end and challenge the …",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6012681694?se=gtLjuCv-8RGnXsKDd3zf8A&utm_medium=api&utm_source=3ebb75f8&v=A3237925DDE3F6B73497033FC67E6621D964A5C3",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6012681694?se=NpFmyvH-8RGZx7AhyvIdYA&utm_medium=api&utm_source=3ebb75f8&v=A3237925DDE3F6B73497033FC67E6621D964A5C3",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -33,7 +33,7 @@
       "salaryMax": null,
       "createdAt": "2026-12-11T23:41:17Z",
       "descriptionSnippet": "Job Description Job Description Role and Responsibilities: Interface with business stakeholders, understand their data and analytics needs, establish requirement in alignment with data product owners and align on delivery plan. Lead discovery of the current reporting and data landscape: inventory sources, ETL processes, upstream/downstream dependencies, and existing metrics/definition Translate stakeholder requirements and current-state findings into a target pipeline design (batch and near-rea…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6000633519?se=gtLjuCv-8RGnXsKDd3zf8A&utm_medium=api&utm_source=3ebb75f8&v=68C60FC0C8CA5ED2DE1B076C268A76AAA36FB9FA",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6000633519?se=NpFmyvH-8RGZx7AhyvIdYA&utm_medium=api&utm_source=3ebb75f8&v=68C60FC0C8CA5ED2DE1B076C268A76AAA36FB9FA",
       "source": "Adzuna",
       "extractedKeywords": [
         "Reporting",
@@ -52,7 +52,7 @@
       "salaryMax": null,
       "createdAt": "2026-12-18T17:54:17Z",
       "descriptionSnippet": "Job Description Job Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Data Analysts & Spreadsheet Specialists (Must own MacBook) Type: Contract Compensation: $50–$60/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Complete and narrate real data analysis an…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6010267606?se=gtLjuCv-8RGnXsKDd3zf8A&utm_medium=api&utm_source=3ebb75f8&v=CA5A986787FDFE61B954623B1244070F9F59A116",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6010267606?se=NpFmyvH-8RGZx7AhyvIdYA&utm_medium=api&utm_source=3ebb75f8&v=CA5A986787FDFE61B954623B1244070F9F59A116",
       "source": "Adzuna",
       "extractedKeywords": [
         "Excel"
@@ -69,7 +69,7 @@
       "salaryMax": null,
       "createdAt": "2026-12-18T17:48:19Z",
       "descriptionSnippet": "Job Description Job Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Analyst / Insights Experts Type: Contract Compensation: $80–$160/hour Location: Remote Role Responsibilities Review and assess domain-specific documents for quality, accuracy, and relevance. Provide structured f…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6010260874?se=gtLjuCv-8RGnXsKDd3zf8A&utm_medium=api&utm_source=3ebb75f8&v=495B771D73D77C3CD3F80109CA2AC3B411A38FFB",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6010260874?se=NpFmyvH-8RGZx7AhyvIdYA&utm_medium=api&utm_source=3ebb75f8&v=495B771D73D77C3CD3F80109CA2AC3B411A38FFB",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -160,22 +160,21 @@
       ]
     },
     {
-      "id": "6005337163",
+      "id": "5743725288",
       "title": "Data Analyst",
-      "company": "vTech Solution",
-      "location": "Alberta, Canada",
+      "company": "Sapsol Technologies Inc",
+      "location": "Winnipeg region, Manitoba",
       "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 99840,
-      "salaryMax": 124800,
-      "createdAt": "2026-12-15T14:01:40Z",
-      "descriptionSnippet": "Job Summary: The Data Analyst role involves collecting, transforming, and analyzing complex datasets to generate actionable business insights. This position requires expertise in data visualization, statistical analysis, data governance, and procurement analytics to support service delivery improvements both online and offline. The analyst will develop dashboards, reports, and data models to enable informed decision-making and optimize spending. Responsibilities: Collect, clean, and transform c…",
-      "redirectUrl": "https://www.adzuna.ca/details/6005337163?utm_medium=api&utm_source=3ebb75f8",
+      "contractType": "contract",
+      "salaryMin": 60,
+      "salaryMax": 65,
+      "createdAt": "2026-05-28T16:23:55Z",
+      "descriptionSnippet": "You will support a critical operational reporting and data initiative within a university environment. This role focuses on modernizing legacy reporting systems, improving data access, and enabling better decision-making across faculties and departments. Responsibilities Analyze legacy PHP applications with embedded SQL to understand system logic Reverse engineer reports to identify data sources, dependencies, and requirements Develop SQL queries and data extracts to support reporting needs Red…",
+      "redirectUrl": "https://www.adzuna.ca/details/5743725288?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": [
-        "Dashboarding",
-        "Reporting",
-        "Data Visualization"
+        "SQL",
+        "Reporting"
       ]
     }
   ]

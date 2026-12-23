@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:18:35.721Z",
+  "generatedAt": "2026-12-23T16:56:25.689Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "id": "5976170859",
+      "id": "6017848113",
       "title": "Frontend Developer (React/Next.js)",
       "company": "Modall",
       "location": "Uxbridge, Durham region",
@@ -123,9 +123,9 @@
       "contractType": null,
       "salaryMin": 60000,
       "salaryMax": 80000,
-      "createdAt": "2026-11-23T09:11:56Z",
+      "createdAt": "2026-12-22T23:57:05Z",
       "descriptionSnippet": "Job Description Job Description About Us Modall is a software development agency based in Uxbridge, Ontario. We are a high-performance team of five, partnering with large enterprises, professional athletes, startups, and Web3 pioneers. We build MVPs, AI applications, SaaS platforms, and mobile apps that push the boundaries of modern tech. Our culture is startup-driven and ambitious. The founders have been building businesses together since 2019 and work with high intensity. We are looking for a…",
-      "redirectUrl": "https://www.adzuna.ca/details/5976170859?utm_medium=api&utm_source=3ebb75f8",
+      "redirectUrl": "https://www.adzuna.ca/details/6017848113?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": [
         "React",

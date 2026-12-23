@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:18:35.721Z",
+  "generatedAt": "2026-12-23T16:56:25.689Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -18,7 +18,7 @@
       "salaryMax": 85000,
       "createdAt": "2026-11-27T09:14:23Z",
       "descriptionSnippet": "Job Description Job Description JOB SUMMARY & SCOPE This Position is to provide media (supplies) cost estimating and product recommendation support for opportunities provided by the sales teams. Position will also be responsible for partner management for the media suppliers in Canada, including the assessment and qualification of new vendor partners. KEY ACCOUNTABILITIES: Manage Media Vendors for Canada. Provide Pricing Estimates for Media Opportunities based on specifications or samples. Prov…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=puEFuSv-8RGwR-gctU1baw&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/5980824846?se=2FeFyvH-8RGO1oxVXcWWmQ&utm_medium=api&utm_source=3ebb75f8&v=0A1730BCF73CE0B877758E2A900DC9B5F3FD9F97",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -68,6 +68,25 @@
       "extractedKeywords": []
     },
     {
+      "id": "6017708121",
+      "title": "Product Manager",
+      "company": "Klick",
+      "location": "Toronto, Ontario",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-22T21:09:48Z",
+      "descriptionSnippet": "Job Description Job Description Product Managers at Klick own a product area from discovery through launch and adoption, shaping solutions at the intersection of healthcare and marketing. You will work directly with users and collaborate with senior product leaders, business stakeholders, and technical teams to define the \"why\" and \"what\" behind the products built. This is a permanent, hybrid role based in Toronto. What You’ll Do Own the product roadmap with product leadership, tying goals and …",
+      "redirectUrl": "https://www.adzuna.ca/details/6017708121?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Communication",
+        "Stakeholder Management",
+        "Roadmapping"
+      ]
+    },
+    {
       "id": "6016089094",
       "title": "Product Manager",
       "company": "Zortech Solutions",
@@ -113,7 +132,7 @@
       "extractedKeywords": []
     },
     {
-      "id": "5976171876",
+      "id": "6017848544",
       "title": "Product Manager",
       "company": "Starboard Recruitment",
       "location": "Vancouver, Greater Vancouver",
@@ -121,9 +140,9 @@
       "contractType": "contract",
       "salaryMin": 249600,
       "salaryMax": 280800,
-      "createdAt": "2026-11-23T09:15:11Z",
+      "createdAt": "2026-12-22T23:59:31Z",
       "descriptionSnippet": "Job Description Job Description Follow Starboard Recruitment on LinkedIn for ongoing job opportunities, market updates and advice: https://www.linkedin.com/company/starboard -recruitment Starboard Recruitment, on behalf of our client, is searching for an experienced Product Manager. Opportunity is with a leading Canada based tech company. Our team will reach out to qualified candidates and discuss in further detail. Job Responsibilities Conduct in-depth product discovery to identify user needs …",
-      "redirectUrl": "https://www.adzuna.ca/details/5976171876?utm_medium=api&utm_source=3ebb75f8",
+      "redirectUrl": "https://www.adzuna.ca/details/6017848544?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": []
     },
@@ -142,23 +161,6 @@
       "source": "Adzuna",
       "extractedKeywords": [
         "Stakeholder Management"
-      ]
-    },
-    {
-      "id": "5846356689",
-      "title": "Product Manager",
-      "company": "IPG",
-      "location": "Truro, Colchester",
-      "category": "Sales Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-08-18T04:23:40Z",
-      "descriptionSnippet": "Position Description Title: Product Manager Department: Product Management Immediate Supervisor: VP Product Management and Customer Experience Status: Exempt Position Purpose: Lead the growth and success of an assigned product line by developing market-driven strategies, identifying new opportunities, and advancing product innovation. Through strong collaboration and customer engagement, this role helps drive sustainable revenue growth and long-term market leadership. Principal Accountabilities…",
-      "redirectUrl": "https://www.adzuna.ca/details/5846356689?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Communication"
       ]
     }
   ]
