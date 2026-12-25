@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:54:46.697Z",
+  "generatedAt": "2026-12-25T16:56:29.165Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -7,161 +7,6 @@
     "resultsPerPage": 10
   },
   "jobs": [
-    {
-      "id": "5988668297",
-      "title": "Safety Data Analyst",
-      "company": "Armour Transportation Systems",
-      "location": "Dartmouth, Halifax region",
-      "category": "Admin Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-03T17:35:07Z",
-      "descriptionSnippet": "Job Description Job Description Description Join the Armour Team Today! Position Overview: To support the Safety Manager by collecting, organizing, analyzing and presenting safety-related information. The position provides accurate and timely reports, spreadsheets and presentation materials to help management monitor safety performance, identify trends and support informed decisions across the fleet and warehouse operations. Location : Dartmouth, NS or Moncton, NB Schedule : Monday - Friday | 8…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5988668297?se=wC_pubr_8RG9T98GgRMdPQ&utm_medium=api&utm_source=3ebb75f8&v=806044ABD51771B0B72A397F1ADEB74A9570374D",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Excel",
-        "Reporting"
-      ]
-    },
-    {
-      "id": "5988664914",
-      "title": "Safety Data Analyst",
-      "company": "Armour Transportation Systems",
-      "location": "Moncton, Westmorland",
-      "category": "Admin Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-03T17:31:23Z",
-      "descriptionSnippet": "Job Description Job Description Description Join the Armour Team Today! Position Overview: To support the Safety Manager by collecting, organizing, analyzing and presenting safety-related information. The position provides accurate and timely reports, spreadsheets and presentation materials to help management monitor safety performance, identify trends and support informed decisions across the fleet and warehouse operations. Location : Dartmouth, NS or Moncton, NB Schedule : Monday - Friday | 8…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5988664914?se=wC_pubr_8RG9T98GgRMdPQ&utm_medium=api&utm_source=3ebb75f8&v=8B514DC3AA9F38ABFCFF890E4F573789C59514D5",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Excel",
-        "Reporting"
-      ]
-    },
-    {
-      "id": "6011041490",
-      "title": "Data Analyst",
-      "company": "Navitas",
-      "location": "Burnaby, Greater Vancouver",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-19T05:49:23Z",
-      "descriptionSnippet": "Job Description Job Description Since 1994, Navitas has been a respected leader in global higher education. As pioneers in the university pathway sector, we have trusted partnerships with more than 30 forward-thinking universities in Australia, New Zealand, United States, Canada, United Kingdom, The Netherlands, United Arab Emirates, Singapore, and Sri Lanka. We provide our partners with access to resources and expertise to help drive large-scale initiatives that provide tangible, lasting benef…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6011041490?se=wC_pubr_8RG9T98GgRMdPQ&utm_medium=api&utm_source=3ebb75f8&v=2A2A6CD34AC5505E86450430D84E5FECDF993F0C",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "6005500291",
-      "title": "Data Analyst",
-      "company": "Teckhorizon Inc",
-      "location": "Edmonton, Edmonton region",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-15T17:53:02Z",
-      "descriptionSnippet": "Job Description Job Description Our Client is seeking an experienced Data Analyst with strong expertise in Power BI, procurement and spend analytics, data transformation, statistical analysis, and business intelligence. The successful candidate will develop analytical solutions, automate reporting workflows, and translate complex datasets into actionable business insights to support strategic decision-making. Key Responsibilities Collect, clean, transform, and analyze complex datasets to ensure…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6005500291?se=wC_pubr_8RG9T98GgRMdPQ&utm_medium=api&utm_source=3ebb75f8&v=484C0D3AAA8C3E7D33571C64B2FFB916CAD54B39",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Power BI",
-        "Reporting"
-      ]
-    },
-    {
-      "id": "5998548098",
-      "title": "Data Analyst",
-      "company": "Whopper Technologies",
-      "location": "Edmonton, Edmonton region",
-      "category": "IT Jobs",
-      "contractType": "contract",
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-10T17:40:26Z",
-      "descriptionSnippet": "Job Description Job Description Job Title: Senior Data Analyst Location: Edmonton, Alberta, Remote Seniority on the skill/s required on this requirement: Senior Estimated Duration : 6 months with possible extension for another 24 months Work authorization: any (candidate must be authorized to work in CA) Job Summary: We are seeking a talented and versatile Data Analyst to join our dynamic team. The ideal candidate will have a strong foundation in data engineering practices, combined with the an…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/5998548098?se=wC_pubr_8RG9T98GgRMdPQ&utm_medium=api&utm_source=3ebb75f8&v=525DAD76EC63F0D3B4E2AA23E6ABDE8101C99E2B",
-      "source": "Adzuna",
-      "extractedKeywords": []
-    },
-    {
-      "id": "6004604721",
-      "title": "Data Analyst",
-      "company": "J M Group Inc",
-      "location": "Toronto, Ontario",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-14T23:43:04Z",
-      "descriptionSnippet": "Job Description Job Description Must have 8 years of Business domain experience as a Data Analyst experience of client facing products Key skills required Data analysis and data mapping lineage Data modelling conceptual logical and physical Extensive hands-on use of AI tool seg GenAI assistants and coding copilots to accelerate analysis mapping documentation and validation Data hub experience eg designing sourcing and onboarding data into a data hub or platform SQL Mongo DB experience EDL envir…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6004604721?se=wC_pubr_8RG9T98GgRMdPQ&utm_medium=api&utm_source=3ebb75f8&v=338AED2D5F964EB26D99922A63BA18AB8FA749A0",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "SQL"
-      ]
-    },
-    {
-      "id": "6008142028",
-      "title": "Data Analyst",
-      "company": "Brandt Corporate Services Ltd",
-      "location": "Regina, Regina region",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-17T05:54:57Z",
-      "descriptionSnippet": "Job Description Job Description Brandt Corporate Services Ltd is currently seeking a Data Analyst for our Regina, SK, location. The Data Analyst is responsible for analyzing and interpreting data to deliver actionable insights that enhance sales, marketing, and customer engagement strategies. This role focuses on data visualization, reporting, and cross-functional collaboration to support informed decision-making across the organization. Who We Are Brandt is a customer driven company, privately…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6008142028?se=wC_pubr_8RG9T98GgRMdPQ&utm_medium=api&utm_source=3ebb75f8&v=415B9A7E945795369EF5A034F758074CB4D6D005",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Communication",
-        "Reporting",
-        "Data Visualization",
-        "Stakeholder Management"
-      ]
-    },
-    {
-      "id": "6016366366",
-      "title": "Data Analyst",
-      "company": "Zortech Solutions",
-      "location": "Edmonton, Edmonton region",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "createdAt": "2026-12-21T18:22:09Z",
-      "descriptionSnippet": "Job Description Job Description Data Analyst Period - 2025-07-02 to 2025-12-01 (Extended upto 6 Months) Hybrid/Canada Work Location: 10155 - 102 ST Edmonton Alberta CAN T5J 4G8 Description: A Data Analyst is expected to provide expertise in data collection, data-driven storytelling, statistical analysis, data modelling and visualization, data policies and governance standards. The data analyst will also create plans and strategies to identify the various linkages between new and existing data f…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6016366366?se=wC_pubr_8RG9T98GgRMdPQ&utm_medium=api&utm_source=3ebb75f8&v=8F042A30A9F4442EC90F9D0840320649F8B5CA35",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Data Visualization"
-      ]
-    },
-    {
-      "id": "6004915902",
-      "title": "Data Analyst",
-      "company": "CYNET SYSTEMS",
-      "location": "Edmonton, Edmonton region",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 135200,
-      "salaryMax": 145600,
-      "createdAt": "2026-12-15T05:50:43Z",
-      "descriptionSnippet": "Job Description Job Description Pay Range: $65.00hr - $70.00hr Job Overview: A Data Analyst provides expertise in instrumentation and data collection, data-driven storytelling, statistical analysis, modelling, and data visualizations, developing data policies and governance standards, and developing service analytics standards and practices (inclusive of both digital and non-digital service implementation). The role creates plans and strategies that will identify the various linkages between ne…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6004915902?se=wC_pubr_8RG9T98GgRMdPQ&utm_medium=api&utm_source=3ebb75f8&v=5AEFEC560AF4E53908949CA1F1028600F73052E3",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "Data Visualization"
-      ]
-    },
     {
       "id": "6000633519",
       "title": "Data Analyst",
@@ -173,13 +18,162 @@
       "salaryMax": null,
       "createdAt": "2026-12-11T23:41:17Z",
       "descriptionSnippet": "Job Description Job Description Role and Responsibilities: Interface with business stakeholders, understand their data and analytics needs, establish requirement in alignment with data product owners and align on delivery plan. Lead discovery of the current reporting and data landscape: inventory sources, ETL processes, upstream/downstream dependencies, and existing metrics/definition Translate stakeholder requirements and current-state findings into a target pipeline design (batch and near-rea…",
-      "redirectUrl": "https://www.adzuna.ca/land/ad/6000633519?se=wC_pubr_8RG9T98GgRMdPQ&utm_medium=api&utm_source=3ebb75f8&v=68C60FC0C8CA5ED2DE1B076C268A76AAA36FB9FA",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6000633519?se=_CZ_IYQA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=3ebb75f8&v=68C60FC0C8CA5ED2DE1B076C268A76AAA36FB9FA",
       "source": "Adzuna",
       "extractedKeywords": [
         "Reporting",
         "Stakeholder Management",
         "Metrics"
       ]
+    },
+    {
+      "id": "6018612145",
+      "title": "Salesforce Data Analyst",
+      "company": "FINTECH PROFESSIONALS CORP",
+      "location": "Toronto, Ontario",
+      "category": "IT Jobs",
+      "contractType": "contract",
+      "salaryMin": 62400,
+      "salaryMax": 75920,
+      "createdAt": "2026-12-23T12:14:28Z",
+      "descriptionSnippet": "Job Description Job Description Official Job Title: Data Analyst - Salesforce Location : 40 King Street W (40 KING) Onsite : 3 days in-office Anchor days : Monday, Wednesday, Thursday Contract Duration : 01/04/2027 to 05/31/2027 Possibility of extension : Yes, based on performance and business needs Conversion to FTE: Yes, based on performance and business needs Number of Positions : 1 Schedule Hours : 9am-5pm Monday-Friday; standard 37.5 hrs/week RESPONSIBILITIES : • Analyzes performance of pr…",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6018612145?se=_CZ_IYQA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=3ebb75f8&v=9E1E5E0EF77DF775DAFE969A8A915991582EDA81",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "6010267606",
+      "title": "Data Analyst - Spreadsheet Specialist",
+      "company": "Mercor",
+      "location": "Canada",
+      "category": "IT Jobs",
+      "contractType": "contract",
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-18T17:54:17Z",
+      "descriptionSnippet": "Job Description Job Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Data Analysts & Spreadsheet Specialists (Must own MacBook) Type: Contract Compensation: $50–$60/hour Location: Remote Commitment: 10–20 hours/week Role Responsibilities Complete and narrate real data analysis an…",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6010267606?se=_CZ_IYQA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=3ebb75f8&v=CA5A986787FDFE61B954623B1244070F9F59A116",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Excel"
+      ]
+    },
+    {
+      "id": "6010260874",
+      "title": "Data Analyst - Insights Specialist",
+      "company": "Mercor",
+      "location": "Canada",
+      "category": "IT Jobs",
+      "contractType": "contract",
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-12-18T17:48:19Z",
+      "descriptionSnippet": "Job Description Job Description About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Analyst / Insights Experts Type: Contract Compensation: $80–$160/hour Location: Remote Role Responsibilities Review and assess domain-specific documents for quality, accuracy, and relevance. Provide structured f…",
+      "redirectUrl": "https://www.adzuna.ca/land/ad/6010260874?se=_CZ_IYQA8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=3ebb75f8&v=495B771D73D77C3CD3F80109CA2AC3B411A38FFB",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5703538141",
+      "title": "Data Analyst",
+      "company": "ADF Medical Services Inc.",
+      "location": "Toronto Dominion Centre, City of Toronto",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-04-18T07:11:31Z",
+      "descriptionSnippet": "Here's your clean, copy-ready job posting: JOB OPENING — Remote Data Analyst ADF Medical Services Inc. We're looking for a sharp, analytical Remote Data Analyst to help us turn data into actionable insights. If you love working with numbers, spotting trends, and making data meaningful — this role is for you. Role: Remote Data Analyst Department: Analytics & Business Intelligence Location: Fully Remote Type: Full-Time / Part-Time What You'll Do: Collect, clean, and analyze large sets of patient …",
+      "redirectUrl": "https://www.adzuna.ca/details/5703538141?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5703538140",
+      "title": "Data Analyst",
+      "company": "ADF Medical Services Inc.",
+      "location": "Coal Harbour, Vancouver",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-04-18T07:11:31Z",
+      "descriptionSnippet": "JOB OPENING - Data Analyst ADF Medical Services Inc. We're seeking a results-driven and detail-oriented Data Analyst to join our growing analytics team. If you have a strong analytical mindset, love working with data, and want to make a real impact in the healthcare industry — this role is for you. Role: Data Analyst Department: Analytics & Business Intelligence Location: Fully Remote Type: Full-Time / Part-Time What You'll Do: Analyze and interpret complex healthcare and operational datasets D…",
+      "redirectUrl": "https://www.adzuna.ca/details/5703538140?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
+      "id": "5988631527",
+      "title": "Data Analyst",
+      "company": "neurohire.ai",
+      "location": "Canada",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 75000,
+      "salaryMax": 95000,
+      "createdAt": "2026-12-03T17:08:02Z",
+      "descriptionSnippet": "NeuroHire is seeking a motivated and analytical Data Analyst to collect, process, analyze, and interpret data to support business decisions and improve operational performance. This entry-level opportunity is ideal for recent graduates with a strong foundation in data analytics, statistics, mathematics, computer science, or business analytics. The selected candidate will collaborate with business, technology, and analytics teams to identify trends, generate insights, develop reports and dashboa…",
+      "redirectUrl": "https://www.adzuna.ca/details/5988631527?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Communication",
+        "Reporting"
+      ]
+    },
+    {
+      "id": "5919417161",
+      "title": "Data Analyst",
+      "company": "Sapsol Technologies Inc",
+      "location": "Longueuil, Champlain",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": null,
+      "salaryMax": null,
+      "createdAt": "2026-10-08T13:06:01Z",
+      "descriptionSnippet": "About the job Roles & Responsibilities Work with structured operational data using Python and Excel to clean, analyze, and compute insights Support the Data Analytics Lead in building and maintaining Power BI dashboards and reports Pull and work with data from Databricks when required for analysis Perform exploratory data analysis to identify trends, patterns, and anomalies in operational datasets Assist in connecting data across different operational systems to support root-cause analysis Coll…",
+      "redirectUrl": "https://www.adzuna.ca/details/5919417161?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "Python",
+        "Excel",
+        "Power BI",
+        "Dashboarding",
+        "Reporting"
+      ]
+    },
+    {
+      "id": "5743725288",
+      "title": "Data Analyst",
+      "company": "Sapsol Technologies Inc",
+      "location": "Winnipeg region, Manitoba",
+      "category": "IT Jobs",
+      "contractType": "contract",
+      "salaryMin": 60,
+      "salaryMax": 65,
+      "createdAt": "2026-05-28T16:23:55Z",
+      "descriptionSnippet": "You will support a critical operational reporting and data initiative within a university environment. This role focuses on modernizing legacy reporting systems, improving data access, and enabling better decision-making across faculties and departments. Responsibilities Analyze legacy PHP applications with embedded SQL to understand system logic Reverse engineer reports to identify data sources, dependencies, and requirements Develop SQL queries and data extracts to support reporting needs Red…",
+      "redirectUrl": "https://www.adzuna.ca/details/5743725288?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": [
+        "SQL",
+        "Reporting"
+      ]
+    },
+    {
+      "id": "6019732754",
+      "title": "Data Analyst",
+      "company": "University of British Columbia",
+      "location": "Greater Vancouver, British Columbia",
+      "category": "Scientific & QA Jobs",
+      "contractType": null,
+      "salaryMin": 68307,
+      "salaryMax": 98154,
+      "createdAt": "2026-12-24T05:45:34Z",
+      "descriptionSnippet": "Job Title Data Analyst Job Category M&P - AAPS Job Profile AAPS Salaried - Research and Facilitation, Level A Job Family Group Staff - Non Union Department Liauw Lab | Obstetrics and Gynaecology | Faculty of Medicine Compensation Range $5,692.25 - $8,179.50 CAD Monthly The Compensation Range is the span between the minimum and maximum base salary for a position. The midpoint of the range is approximately halfway between the minimum and the maximum and represents an employee that possesses full …",
+      "redirectUrl": "https://www.adzuna.ca/details/6019732754?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
     }
   ]
 }
