@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:13:25.463Z",
+  "generatedAt": "2026-12-31T17:35:46.521Z",
   "source": "Adzuna",
   "country": "ca",
   "query": {
@@ -81,6 +81,21 @@
       ]
     },
     {
+      "id": "6026390004",
+      "title": "Senior Frontend Developer (Vue.js)",
+      "company": "Zaui",
+      "location": "Greater Vancouver, British Columbia",
+      "category": "IT Jobs",
+      "contractType": null,
+      "salaryMin": 100000,
+      "salaryMax": 125000,
+      "createdAt": "2026-12-31T05:50:02Z",
+      "descriptionSnippet": "Senior Frontend Developer (Vue.js) This position is open to candidates across Canada and is fully remote with a preference given to those based in Vancouver or the Lower Mainland. About Zaui At Zaui, quality is at the heart of everything we build. We are a small but fun team! For over two decades, Zaui's enterprise-level tour and reservation management software has helped tour and activity operators manage operations, grow bookings and create all-round memorable guest experiences. We have a big…",
+      "redirectUrl": "https://www.adzuna.ca/details/6026390004?utm_medium=api&utm_source=3ebb75f8",
+      "source": "Adzuna",
+      "extractedKeywords": []
+    },
+    {
       "id": "5981643518",
       "title": "Frontend Developer - React/Node.js",
       "company": "Capco",
@@ -159,23 +174,6 @@
       "createdAt": "2026-11-28T04:52:56Z",
       "descriptionSnippet": "About ShareGate ShareGate is the leading Microsoft 365 migration and governance platform, trusted by over 100,000 IT pros for its unmatched simplicity. It offers the simplest, most reliable, and most affordable way to move business data to Microsoft 365. Whether migrating from Google Workspace, file shares, Exchange Online, SharePoint On-Premises, or tenant-to-tenant, ShareGate gets the job done, without surprises. From cloud transformation to M&A integration, it keeps things just damn simple. …",
       "redirectUrl": "https://www.adzuna.ca/details/5981642332?utm_medium=api&utm_source=3ebb75f8",
-      "source": "Adzuna",
-      "extractedKeywords": [
-        "React"
-      ]
-    },
-    {
-      "id": "5981655428",
-      "title": "Senior Frontend Developer (React) - ShareGate",
-      "company": "Workleap",
-      "location": "Canada",
-      "category": "IT Jobs",
-      "contractType": null,
-      "salaryMin": 125000,
-      "salaryMax": 160000,
-      "createdAt": "2026-11-28T05:05:15Z",
-      "descriptionSnippet": "Company Description Workleap is a Montreal-based tech company, founded in 2006. We're builders at heart, we make simple products that actually matter to the people who use them. We have two product lines: Workleap , built to make every manager more effective, and ShareGate , the world's leading solution for Microsoft 365 migration and governance. More than 15,000 companies worldwide trust us to do exactly that. We're intentional about who joins us. If you're the kind of person who gets excited …",
-      "redirectUrl": "https://www.adzuna.ca/details/5981655428?utm_medium=api&utm_source=3ebb75f8",
       "source": "Adzuna",
       "extractedKeywords": [
         "React"
